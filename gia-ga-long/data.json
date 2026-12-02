@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-02T08:00:33.359Z",
-  "lastScan": "2026-12-02T08:00:33.359Z",
+  "updated": "2026-12-02T12:27:24.283Z",
+  "lastScan": "2026-12-02T12:27:24.283Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1262,6 +1262,17 @@
    35929
   ],
   [
+   "2026-11-23",
+   49983,
+   44346,
+   49167,
+   34139,
+   34500,
+   32500,
+   48143,
+   34357
+  ],
+  [
    "2026-11-26",
    50034,
    44769,
@@ -1414,9 +1425,9 @@
    "source": "HTV"
   },
   {
-   "title": "Công nghệ cao: Mở hướng phát triển cho ngành chăn nuôi bò sữa - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDBzYnRFTWFCWUl0b2NteHRNb25KaUVKQ25CTzFBZDJGTDR4YlgxREF3Sm1EOHVrVzFWR0pyd0FENktuZFg4X1lKNTlMSnJSZFZUbmZlMGp1TEYxTmgyQWV6NEJoNG93cUpITk5acVJoMHI4WGpqWnNLUTBJaHdyemFXUHZVcEw2Z1Vndg?oc=5",
-   "date": "2026-12-01",
+   "title": "Bản tin thị trường thịt thế giới và Việt Nam tháng 11.2026 - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd1NkTENLc21kcW1pQmF2VU12M0tEaDZfQk4yaEFKLVNFbXpDVFM0LUVXWnI0QzI1RmJaY29NV1lUdGEzSHZ2ei12eWd6ODlsTG9UZ2FGQ2JfSURtS19pUVJYeTB5S3M4OFUyQ3RObHRweHB3N1MyS05FZGQ5OC1XVWFtd1lwUFNQekE?oc=5",
+   "date": "2026-12-02",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
@@ -1430,12 +1441,6 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVzFhVFRWQ3VMaHROd3B1U2I0eHcwSUZ1QklibjBXTHUzdzEyNS1temhlTWlwdlRCNFFKQnRqQ1Q1QmYyeWRJanFzcEVLOXZYUERKdGNNX3RpRFpQUzlPYnhSdXpmclpIZDR3VXpyT21SZ0xpdVp0SWs0bnJiaWk2TDcwODhLTVBDdWc?oc=5",
    "date": "2026-11-30",
    "source": "Tạp chí Nông Thôn Việt"
-  },
-  {
-   "title": "Giá cả đầu ngày: Gà ta 130.000 đồng/kg, chanh vàng Trung Quốc giảm giá, hàng Úc đua khuyến mãi - SkyDoor News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0NiZVdjOE1JUm9za29ZOERXdk5CZzFYZkM5aGpFcDQ2VXB2NWV4ckFfY1o5bllJM3hGblNJVHBuU1pCQVhSRlNnbl8za1kzdWZUYTJfbDBYOVp1ZGZOMmc5RDVjbmZkSnJMYlFQVmF3OUJMWW11SWI5WUtLMGdhQ2gtWVNPMHdLM1h1LVZ1Ym5vTXQ5SXRqczFnMVdzNG1Obng3dk9obzA?oc=5",
-   "date": "2026-11-30",
-   "source": "SkyDoor News"
   },
   {
    "title": "PSW: Kết hợp chuyên môn dinh dưỡng Hàn Quốc với sản xuất thức ăn thú cưng tại Việt Nam - Tạp chí Chăn nuôi Việt Nam",
@@ -1576,6 +1581,19 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-02T12:27:24.283Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 1 ngày · tin: 19 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 1,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
+    "Bảng giá mới: không · GreenFeed mới: 1 ngày · tin: 19 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-02T08:00:33.359Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 1 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -1988,20 +2006,6 @@
     "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
     "  Không đọc được GreenFeed 2026-02-02",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 15 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-11-18T11:33:54.551Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 17 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 45 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
-    "  Không đọc được GreenFeed 2026-02-02",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 17 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
    ]
   }
  ]
