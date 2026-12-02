@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-02T12:27:24.283Z",
-  "lastScan": "2026-12-02T12:27:24.283Z",
+  "updated": "2026-12-02T13:54:46.609Z",
+  "lastScan": "2026-12-02T13:54:46.609Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1413,6 +1413,12 @@
  ],
  "news": [
   {
+   "title": "Dự án KOICA – VNUA đồng hành cùng Việt Nam phát triển chăn nuôi xanh, thân thiện môi trường - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX3pUUFRIZVhoVU42MVlpMFlWNmU1T0ZTQ1BvWjNOZHMybWcxTFlrTGFqM0FjaU1UV0JqUFVWMmpiQXoyeXJKYnU5MHozOXBXWHFWNTJ4TDl3OUZjby0tblpBelIwRU5OUW80R3Qtc1FCZXhnTURfQ3JoVFlhYm4teHJLNzFaUDkxS3JrcGZUN2c4UjUzbVJ1MG81TFNTQkJITWFRRFlBMW42U0RnejFkY0Rn?oc=5",
+   "date": "2026-12-02",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
    "title": "Nghi lễ dâng xôi gà độc đáo ở Bắc Ninh thành Di sản văn hóa phi vật thể quốc gia - Thuonghieucongluan.com.vn",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQenVieC1iNmVKUldBMkZFRW1zNFRFbWkxRHAycEF1RlBtZG42NkFTWV9pRU0yazM3VEhmc1dmeHRZOW1fbDllOUg1b3plWWtYRnBMZ3pKT053eWlfS2pLUm15dmU2UGQ1ZGlHT2tQalQtaGpGb0xPQVhBUW9hWFczb1U1dVJvTXBoRkUxUFg1Tzg4ZzhoNE1hMDl3aGpzUVBmUUpiam83c3NSNmdHcDJDTHhDZFhuVk1MVVdEN1FtUTB5Z0RDbnc?oc=5",
    "date": "2026-12-02",
@@ -1425,8 +1431,8 @@
    "source": "HTV"
   },
   {
-   "title": "Bản tin thị trường thịt thế giới và Việt Nam tháng 11.2026 - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd1NkTENLc21kcW1pQmF2VU12M0tEaDZfQk4yaEFKLVNFbXpDVFM0LUVXWnI0QzI1RmJaY29NV1lUdGEzSHZ2ei12eWd6ODlsTG9UZ2FGQ2JfSURtS19pUVJYeTB5S3M4OFUyQ3RObHRweHB3N1MyS05FZGQ5OC1XVWFtd1lwUFNQekE?oc=5",
+   "title": "Hưng Yên: Chủ động phòng dịch bệnh trong chăn nuôi dịp cuối năm - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM09TM2dSMHktdGlNdXVLUjRUWnJfS2NaQmpmMzVWYUpGdE9FUVNfMnFuSUNIVHpoeDhyMUNCVTRVRk1JVlhqTnlWV1JOTG0wRGZQUzFEZXdUamFUVGt2MWpkT2loNmdyWEhnYm5GMF9DODBvajM3VWlaLXBJLTBnRVpXS29iQWxka2Z5SUxqVQ?oc=5",
    "date": "2026-12-02",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1581,6 +1587,19 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-02T13:54:46.609Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-02T12:27:24.283Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 1 ngày · tin: 19 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -1992,20 +2011,6 @@
     "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
     "  Không đọc được GreenFeed 2026-02-02",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 14 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-11-18T18:52:23.714Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 15 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 45 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
-    "  Không đọc được GreenFeed 2026-02-02",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 15 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
    ]
   }
  ]
