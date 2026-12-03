@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-03T16:36:49.276Z",
-  "lastScan": "2026-12-03T16:36:49.276Z",
+  "updated": "2026-12-03T22:09:20.330Z",
+  "lastScan": "2026-12-03T22:09:20.330Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1461,14 +1461,14 @@
    "source": "Báo Tuổi Trẻ"
   },
   {
-   "title": "PSW: Kết hợp chuyên môn dinh dưỡng Hàn Quốc với sản xuất thức ăn thú cưng tại Việt Nam - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0ZJeHhqMDFlakhLV0FVeDhiWTlHMFk5UnJvWllOTzRoeU4xcTBWQnRNYnFHRncydl9Vcy1JYkNTSm1iYTNReWJUUnNoaXdjWURQbm9NRmhMMHJ1NU5uWmYxbFV0VHFOY1dzRjZ0aHNfWDRwSW9CN2l4dkZ6cUk5bFlHNlI3b1ltY0VXUnVlRzhoZ1F5Z3gwOFJ2WENPQTRHV0xpLXh4QmJNeEtWN0E?oc=5",
+   "title": "Tập đoàn FUJINUCO khởi công trại heo ông bà, bố mẹ quy mô 2.400 nái và 15.000 heo thịt - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSEVJSG10RFNnR0d2c21CUUhtcmhtYXJlWmdRcnhMMTU4VEk0bTNCclBfcTR4R0dHQm5SNnFSTXRWanRmUlRCMGh5WERXaEZXa1lSUmtXcHVBUENDQWVmY29Lc0ZrNlM4X0FXV1psVUtac1RnT21DQThFUnlwa1QtLUwtTzgzQTlvSjR4UWV0WDRHc1BKQXdFQXZFVmRRT2Y3NkE?oc=5",
    "date": "2026-11-30",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Tập đoàn FUJINUCO khởi công trại heo ông bà, bố mẹ quy mô 2.400 nái và 15.000 heo thịt - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSEVJSG10RFNnR0d2c21CUUhtcmhtYXJlWmdRcnhMMTU4VEk0bTNCclBfcTR4R0dHQm5SNnFSTXRWanRmUlRCMGh5WERXaEZXa1lSUmtXcHVBUENDQWVmY29Lc0ZrNlM4X0FXV1psVUtac1RnT21DQThFUnlwa1QtLUwtTzgzQTlvSjR4UWV0WDRHc1BKQXdFQXZFVmRRT2Y3NkE?oc=5",
+   "title": "PSW: Kết hợp chuyên môn dinh dưỡng Hàn Quốc với sản xuất thức ăn thú cưng tại Việt Nam - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0ZJeHhqMDFlakhLV0FVeDhiWTlHMFk5UnJvWllOTzRoeU4xcTBWQnRNYnFHRncydl9Vcy1JYkNTSm1iYTNReWJUUnNoaXdjWURQbm9NRmhMMHJ1NU5uWmYxbFV0VHFOY1dzRjZ0aHNfWDRwSW9CN2l4dkZ6cUk5bFlHNlI3b1ltY0VXUnVlRzhoZ1F5Z3gwOFJ2WENPQTRHV0xpLXh4QmJNeEtWN0E?oc=5",
    "date": "2026-11-30",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1581,6 +1581,19 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-03T22:09:20.330Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 19 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 19 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-03T16:36:49.276Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 19 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -1984,21 +1997,6 @@
     "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
     "  Không đọc được GreenFeed 2026-02-02",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-11-21T04:01:35.269Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 3 · câu trích nguồn bổ sung: 7 · lỗi tải: 1",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 1,
-   "detail": [
-    "Chăn nuôi Việt Nam: 45 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
-    "  Không đọc được GreenFeed 2026-02-02",
-    "HTTP 429 https://news.google.com/rss/search?q=%22gi%C3%A1+g%C3%A0%22+when:7d&hl=vi&gl=VN&ceid=VN:vi",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 3 · câu trích nguồn bổ sung: 7 · lỗi tải: 1"
    ]
   }
  ]
