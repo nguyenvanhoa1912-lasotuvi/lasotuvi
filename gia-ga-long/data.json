@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-02T18:18:12.718Z",
-  "lastScan": "2026-12-02T18:19:13.919Z",
+  "updated": "2026-12-03T02:05:05.603Z",
+  "lastScan": "2026-12-03T02:05:05.603Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1437,6 +1437,12 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
+   "title": "Gia Lai: Thu hút 313 dự án chăn nuôi, tổng vốn đầu tư dự kiến trên 69.027 tỷ đồng - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQVBWaWVZQlFpWXUxb094VlQ2bk9KWXFaQnM2OGluNzdhOVRhdGlhbFpESThSNTMxRFRGZlhQcDFob0U5dmdOLW81U3RYT3o5Y081VWdGYTRYdmIxOFpuckFPbGpnRzMwQmFmMVlRVUVmOFhBZ0hHYWVEN3ZmMzhNVTFWYzRrSVRZWFpGNmNCQ1p3ZXluYkFxMnkxaE1mRjBTR0N3WWR3?oc=5",
+   "date": "2026-12-02",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
    "title": "Giá cả đầu ngày: Gà ta 130.000 đồng/kg, chanh vàng Trung Quốc giảm giá, hàng Úc đua khuyến mãi - Báo Tuổi Trẻ",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaDJMelhXT1dmM05SSmJrQ3NpMzVfN0hCTTBlVlpFQ2RSMkctVXpWWmk1WW5RRGgtTGNoZVdzLXJIMFJla2xoX2ZTcmFvdER0Y216VnVKZkYtakNvMk9xemIxSVl1MGFtTWQ0Mnl1Zkw2LVB1OUFZcFVWREljVTU5b0hoVWJ0bWcwdVBMMWVtTVB1VVdTbWVrc0NMNTJtbXpHaGtsZ0RMYllHRHBvLTJ3TEhKcjZSRl96bmZEUFpjRk5pdnU5WDA0N3g4OVk?oc=5",
    "date": "2026-11-30",
@@ -1497,14 +1503,14 @@
    "source": "Báo VietNamNet"
   },
   {
-   "title": "Mavin Austfeed Đồng Tháp đưa vào vận hành hệ thống điện mặt trời áp mái - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZmRzQ3VVcmVEZTh2MUZSTW80c1dHazlFVGtjUzBGbnpwT2IzRWF5a25OUGN2bG92cm4zX25pZVhKZWVSRnZFSHZCMS15b0k1Q0dkNHo0MEpPUV90WHVuamVULWJDcy1BVzhaV1dEMl95ellFYmxTRGo4OE01QWQzdUtBdFJKcjJyT2xFdDNBV1FGc3pzN2lzb2QyMA?oc=5",
+   "title": "Chuyên gia Việt Nam khảo sát chuỗi sản xuất thức ăn thô xanh sấy khô tại châu Âu - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT0Jwd1FQeGpPckM3dExFaVVaNTk3VmlfbTctUFZBREhiYXFsY3RaYXpkVWFTb0FrQmtadmZ4ZE1YT1VZVGxub2plNE91bzNkUWtIMXF2ZU1rWjBDWVZRampmZ3k5cFZ5R2JCRkZDQXFTZ3lGclpEaFA0M2N2NjBEOE5USTA3Qk9SbDBHaDF1NU93eWo1c09ybTFUMDhDNlpUSDFGN3RxUQ?oc=5",
    "date": "2026-11-26",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Chuyên gia Việt Nam khảo sát chuỗi sản xuất thức ăn thô xanh sấy khô tại châu Âu - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT0Jwd1FQeGpPckM3dExFaVVaNTk3VmlfbTctUFZBREhiYXFsY3RaYXpkVWFTb0FrQmtadmZ4ZE1YT1VZVGxub2plNE91bzNkUWtIMXF2ZU1rWjBDWVZRampmZ3k5cFZ5R2JCRkZDQXFTZ3lGclpEaFA0M2N2NjBEOE5USTA3Qk9SbDBHaDF1NU93eWo1c09ybTFUMDhDNlpUSDFGN3RxUQ?oc=5",
+   "title": "Mavin Austfeed Đồng Tháp đưa vào vận hành hệ thống điện mặt trời áp mái - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZmRzQ3VVcmVEZTh2MUZSTW80c1dHazlFVGtjUzBGbnpwT2IzRWF5a25OUGN2bG92cm4zX25pZVhKZWVSRnZFSHZCMS15b0k1Q0dkNHo0MEpPUV90WHVuamVULWJDcy1BVzhaV1dEMl95ellFYmxTRGo4OE01QWQzdUtBdFJKcjJyT2xFdDNBV1FGc3pzN2lzb2QyMA?oc=5",
    "date": "2026-11-26",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1587,6 +1593,19 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-03T02:05:05.603Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-02T18:19:13.919Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -1995,20 +2014,6 @@
     "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
     "  Không đọc được GreenFeed 2026-02-02",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 15 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-11-19T04:14:55.011Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 14 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 45 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
-    "  Không đọc được GreenFeed 2026-02-02",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 14 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
    ]
   }
  ]
