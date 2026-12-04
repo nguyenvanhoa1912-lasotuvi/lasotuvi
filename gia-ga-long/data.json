@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-03T22:09:20.330Z",
-  "lastScan": "2026-12-03T22:09:20.330Z",
+  "updated": "2026-12-04T04:09:56.226Z",
+  "lastScan": "2026-12-04T04:09:56.226Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1413,6 +1413,12 @@
  ],
  "news": [
   {
+   "title": "Giá heo hơi ngày 4/12: Cả ba miền đồng loạt giảm, mức cao nhất còn 56.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWs3XzFZQ1ZJUF9TY1R6dTU0Xy1jeF9IZVN6VzN1dEttSVQ0MGh4YmFzR0tEV1ZCeTgyR18xU2IzVWo1cE9ZUDJUeVd5b1Y5OGJ0QzRjcjU3ZmdkREN1cE5BM2dnaGJLMGhnX2VMVWZQVld6eEY0cG1qOHJESU9GeXMzREhGWFJIMjVoTm5zOXREYjN6RndKb1V3WnVvaVNIQ3lCVHpR?oc=5",
+   "date": "2026-12-04",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
    "title": "Giá sản phẩm chăn nuôi (giá tại trại) cả nước ngày 01/12/2026 - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUWt2Y04wRmEzdHV0QVJDWUVEbkxDRkJfR1NzQlJWTXBieFRiaG9aSC1DZHVzdGZfZThDRUpiaTNybFpxdXB5VFlKWGhjWEpzTEVMVFlZX1lzY24yU2xPWmVTV1FST0NxVU9CRUx4R3YxRnIyOW55V2JpcjNWUVNYOEFLb1dfZ0k3eHFV?oc=5",
    "date": "2026-12-03",
@@ -1427,6 +1433,12 @@
   {
    "title": "Giá heo hơi ngày 3/12: Miền Bắc giảm đến 2.000 đồng/kg, miền Nam tiếp tục tăng - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbS1TUHZEbTk3bW5hX09VQXBZaWlybEtEOW52RTdSZW5hYkJOa2x6cHZMVkVIbVFOWHYtLUlhUUpENWIwWVdsRkd3MzdTazI1RW55Q2Vwc3NteDVlMGFINUlSZ2hRa0xDQ1dnN05ldGNZQjFKaFEtakxITDRkLTN6dUlHc25mTDJaZjBrNW51NjMweldqc1BIWk4zOWxqblZnN1E?oc=5",
+   "date": "2026-12-03",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "Viet Nhat Group hợp tác chiến lược với Tập đoàn Muyuan phát triển chương trình thức ăn heo cao sản - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQUw2YkRrZzhGbVYxMGhuRUZQSHlwRGNSZzQ4bk1ZU25iZFdJVF8yb0VZWXZoM2t1YUtKMXpGZkxEMnZvbk5pdFpWNjJPZG5DaTByYlM1MmZfUktJVUZvM1R2SDdxODdET2NUaEVHSEZTdXV5aVVZWEV6YklWQlVfMFBRS3BHOUtSMjFaaXZEQ0hrR3ZReXhHOHhmWWxVYm5CeEpQb05mZGU0dDZsSEl1S0tYazNKSXZrUTNGSkVhUQ?oc=5",
    "date": "2026-12-03",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1455,10 +1467,28 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
+   "title": "Bản tin thị trường thịt thế giới và Việt Nam tháng 11.2026 - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd1NkTENLc21kcW1pQmF2VU12M0tEaDZfQk4yaEFKLVNFbXpDVFM0LUVXWnI0QzI1RmJaY29NV1lUdGEzSHZ2ei12eWd6ODlsTG9UZ2FGQ2JfSURtS19pUVJYeTB5S3M4OFUyQ3RObHRweHB3N1MyS05FZGQ5OC1XVWFtd1lwUFNQekE?oc=5",
+   "date": "2026-12-02",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "Gia Vân (Ninh Bình): Chăn nuôi nhỏ lẻ giữ được sinh kế nhờ sử dụng vaccine - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlhGQWgyamZuNlN4dnplYWNIT1NXelVPN1JqZ3MwOVUzcm1GdXRscTRqTWQ0U2s1eVQ4dWRUNjAyQ2VpemwwUjZoTVNrNTRWSUhJay1DTUR5NE12My02eHZpcV90eGhTRlFiOUpnQTVjbmdwS29VSnItMlBhMGpJZlpSSlUyX0U0dnEzcFNVeHBJTGtyYm15Y3Vva2VLeERsWXpoaWtlSFM4c0st?oc=5",
+   "date": "2026-12-01",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
    "title": "Giá cả đầu ngày: Gà ta 130.000 đồng/kg, chanh vàng Trung Quốc giảm giá, hàng Úc đua khuyến mãi - Báo Tuổi Trẻ",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaDJMelhXT1dmM05SSmJrQ3NpMzVfN0hCTTBlVlpFQ2RSMkctVXpWWmk1WW5RRGgtTGNoZVdzLXJIMFJla2xoX2ZTcmFvdER0Y216VnVKZkYtakNvMk9xemIxSVl1MGFtTWQ0Mnl1Zkw2LVB1OUFZcFVWREljVTU5b0hoVWJ0bWcwdVBMMWVtTVB1VVdTbWVrc0NMNTJtbXpHaGtsZ0RMYllHRHBvLTJ3TEhKcjZSRl96bmZEUFpjRk5pdnU5WDA0N3g4OVk?oc=5",
    "date": "2026-11-30",
    "source": "Báo Tuổi Trẻ"
+  },
+  {
+   "title": "Gà ta rao bán trên mạng chỉ 66.000 đồng/con, rẻ bất thường so với chợ - Tin tức 24h",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTko5N3RYQi0tclZZX0tXZ3NtRWRxTXh3NU5aY2FJdEpKVFNNVVEzVTctUHlqMXhWanBlT3lHZi1WMVlzMjNfT0h2ZTFHNTJ4OUJ1ZW56bjRXNEtqWjQySE5kTHdSUC1MY3FxUF9OZFo4MkJOUmpSNzA5OE5XYXd4bjEzQ0R1SHZvTk5JNTBvZVRuSmEzN0xINXowOVRZR29QUTRxbkx0Sm0ydmc1eUtidml6QXZiWlpneWR5aXd0WF9oVW1OM2w4?oc=5",
+   "date": "2026-11-30",
+   "source": "Tin tức 24h"
   },
   {
    "title": "Tập đoàn FUJINUCO khởi công trại heo ông bà, bố mẹ quy mô 2.400 nái và 15.000 heo thịt - Tạp chí Chăn nuôi Việt Nam",
@@ -1485,12 +1515,6 @@
    "source": "شبكة تواصل الإخبارية"
   },
   {
-   "title": "Giá heo hơi ngày 27/11: Cả ba miền đồng loạt tăng, cao nhất đạt 56.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYVFkX1FJT3RFVWRsWjlfakliSV9RUWdsNGhOUWdHZFRPTGdtT09TckpRLS0wM0dJa2hvVkMtREdheFRMYVVoSlB0OGtUYTF4R1hxLUhMM3hFRE0zUWZNS0VaRmY0TlpTeGJVYnl3UWcwTWhrODBtUmVFN1dkXzNsZHo0M2RVMG5ycFdfLWtPQjZkdEFJTkg1WmxLbFFfcF9PS0E?oc=5",
-   "date": "2026-11-27",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
    "title": "Phúc lợi động vật tại AAAP 2026: Từ tiêu chuẩn quốc tế đến những cơ hội hợp tác mới - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeWlsTF9yY1VibjBhd3pWREVfY3lFbUpoSnFXcFhjQlo3RC13UEhOalpBbVRTVzIzcFFYOXNINkotN2ZtV25ub2lnNnhXYXJaQVhWZ21UWU5id3RYSFp1bEhicVBsU1l1UGpvUk1qVUgxaEtfdmpIRDBsRHZteGNTem9YdmJNSXFnX0cwWWxqVmdkSFdsVVNFemNfX3dVWENJdXdweVRoeFJ6dw?oc=5",
    "date": "2026-11-27",
@@ -1507,18 +1531,6 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGtFTkJmQTRveXQzZ0lOVHlVamUydDkwb193b2hiTzNUYm42ZVJYNGU1aVdBRjlOTmxvRzF6SUxSdUo5UzRibEdBRmZHNGZHaWM2LWw5ZUJlQVF2TUpRNGp1TjFHdzdvbWZNOXBSNlpCUmdyc1VGd3g5TkRxNGZ0R0VncmtPcUFQYXRkVFFlQ1ByYmwteXI5QjRJOWlBNW91dEJnZ2N2YS05UFNFeEZqTjln?oc=5",
    "date": "2026-11-27",
    "source": "VnExpress"
-  },
-  {
-   "title": "Gà ta rao bán trên mạng chỉ 66.000 đồng/con, rẻ bất thường so với chợ - Báo VietNamNet",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY0NXckFSdjlDaV9ZX25lN3J5X1Rxd0VpOFVCV1EwbXRhTzRYWks1RVJ1MHpKcEpJZngtV3VZVndKU3ZFVUlUa0VFRW1EcTV4emc1YURxbGJnTU40eTNfUTg3VHBRTDc0QkRkUHNCMEItcEN0d21TSF9XejYyZWhGY09RTUlwRG9ncTBnOVkzR29mRjdjc2JzdjNJRzhua0Zf?oc=5",
-   "date": "2026-11-26",
-   "source": "Báo VietNamNet"
-  },
-  {
-   "title": "Đừng nuôi con thành 'gà công nghiệp', làm việc đơn giản cũng lúng túng - Báo Tuổi Trẻ",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcGh3U1lZTi1RdGN5ZW1JRFJJdW9HRG1SeVZvMGlieTRNalByY2FNa0MtR1JXU29ROHJ3cUtsZnBvWThyQVppN29pbWRBekM1X1diWmZVeG40dDhtRHdXeTZ3d21OZnhaWmw4cFc5MzFSemlSVE5GQnFNV1lhYkswS1o4em1vaXBwcXA0TERWU2phMWlTdHpXUnRUTF91bm13UzNMbzFyWWdnVUxFQWc?oc=5",
-   "date": "2026-11-26",
-   "source": "Báo Tuổi Trẻ"
   },
   {
    "title": "Gà ta rao bán trên mạng chỉ 66.000 đồng/con, rẻ bất thường so với chợ - Vietnam.vn",
@@ -1581,6 +1593,19 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-04T04:09:56.226Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-03T22:09:20.330Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 19 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -1973,20 +1998,6 @@
   },
   {
    "at": "2026-11-23T03:46:21.630Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 45 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
-    "  Không đọc được GreenFeed 2026-02-02",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-11-22T03:15:53.043Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
    "newTables": [],
    "gfNew": 0,
