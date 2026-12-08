@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-08T08:31:52.008Z",
-  "lastScan": "2026-12-08T08:31:52.008Z",
+  "updated": "2026-12-08T11:15:17.023Z",
+  "lastScan": "2026-12-08T11:15:17.023Z",
   "note": "Chuỗi chính: heo thịt hơi tại trại – bảng giá sản phẩm chăn nuôi cả nước (channuoivietnam.com / Tạp chí Chăn nuôi VN), giá ngày. gf: GreenFeed – cột HEO HƠI bình quân vùng (Nam = Đông Nam Bộ, thêm Tây Nam Bộ) và cột HEO GREENFEED. Số đ/kg.",
   "origin": {
    "2026-10-13": "cnvn",
@@ -1118,7 +1118,7 @@
  ],
  "gfProv": {
   "date": "2026-12-03",
-  "url": "https://www.greenfeed.com.vn/thuc-an-chan-nuoi-gia-suc-gia-cam/bang-gia-thi-truong/?type=vat-nuoi-price&date=2026-12-03",
+  "url": "https://www.greenfeed.com.vn/thuc-an-chan-nuoi-gia-suc-gia-cam/bang-gia-thi-truong/?type=vat-nuoi-price",
   "rows": [
    [
     "TP HÀ NỘI",
@@ -1444,16 +1444,16 @@
    "source": "Laodong.vn"
   },
   {
+   "title": "Giá heo hơi hôm nay 8.12.2026: Nhiều nơi giảm đến 2.000 đồng - Thanh Niên",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEpGYmMtTFZ1aWNZWk5JRExodmJtZ0NxVWs1aDFwUmRjWV9nYTM4cVFyRm9rOU95WE1wQXJJNnZUY09RY1VyNkxKZUlqd1loZlp1VzF3eUR5dmU4X3JqZURnS1NCRG9pdTNSa1hkNVFsX0plX3gtVklCWkFEWURJdXlYdU1MM01NdHp0SHFyN1Z0UnJ1ZGVjQ3IzLU52QWo2Rmc?oc=5",
+   "date": "2026-12-08",
+   "source": "Thanh Niên"
+  },
+  {
    "title": "Giá heo hơi hôm nay 8/12: Thị trường đi ngang, cao nhất 56.000 đồng/kg - Tạp chí Thương trường",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0NxekJkYndCaDdwMGJpdGcySUo4UUZxWTJpemhVcXhhd21meDBLOGVoTGE4SVRWSnVuUVoxYkZLWFZMOFJ3NVp5NlN6ejFWR1lpLUVKcW45bk5vWDNDcUpQYlJ5SWN2bTFlNXc1Y3hNOW5yNDlNQnBQXzJNazNyMnkza3JiLUNCczl6WUVDd2E2akxxQzhrLXBwUlc3LWVSUFhGWkRKdFYtSXYySFJr?oc=5",
    "date": "2026-12-08",
    "source": "Tạp chí Thương trường"
-  },
-  {
-   "title": "Giá heo hơi tiếp tục giảm, bình quân còn 52.200 đồng/kg - Tạp chí Nông Thôn Việt",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQXp2TTEwaFFLYU5sWERUNmFKYzd6eHlUOTdQY2pCR0hTSU5TV3gxZVdkVkNrUXpqbUJxejhrNGdLaHNGWkdwMVRuVE1DbG01bzJ6Z1JoR3p4TnFyekN3aTl1MXRCUGxyX1NOUExKRWptRDhOTHF1aG9hREdhWGNrcENycUd2OGJ3Z3ZTSU9zczM3dTA?oc=5",
-   "date": "2026-12-08",
-   "source": "Tạp chí Nông Thôn Việt"
   },
   {
    "title": "Giá heo hơi ngày 8/12: Miền Bắc và miền Trung đồng loạt giảm, miền Nam giữ giá - Tạp chí Chăn nuôi Việt Nam",
@@ -1462,16 +1462,16 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
+   "title": "Giá heo hơi tiếp tục giảm, bình quân còn 52.200 đồng/kg - Tạp chí Nông Thôn Việt",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQXp2TTEwaFFLYU5sWERUNmFKYzd6eHlUOTdQY2pCR0hTSU5TV3gxZVdkVkNrUXpqbUJxejhrNGdLaHNGWkdwMVRuVE1DbG01bzJ6Z1JoR3p4TnFyekN3aTl1MXRCUGxyX1NOUExKRWptRDhOTHF1aG9hREdhWGNrcENycUd2OGJ3Z3ZTSU9zczM3dTA?oc=5",
+   "date": "2026-12-08",
+   "source": "Tạp chí Nông Thôn Việt"
+  },
+  {
    "title": "Giá heo hơi hôm nay 8/12: Giảm sâu, thấp nhất 50.000 đồng/kg - Tạp chí Doanh nghiệp & Kinh tế xanh",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORks2MGpxaUFNOTZKVGJ2dU5OdjcyOENYLWFfRkhvSFEyX1BUQTNTa3JKRGxGanVhVFI4MENMa29kMnBRVVQtUU9fdkUzNEFvOUVYdGd2WVhsVFBIQ3haMGVjbVNTNDdsV2dxTzdoTmtBN3NoOUxwUzVmS1VHWEZYZWxXaWFZbEVqOThTUkFrTVhXd09ONjBPVHl2MkM4X1VpYjcxQ3d3elVjQ1I0d0Nz?oc=5",
    "date": "2026-12-08",
    "source": "Tạp chí Doanh nghiệp & Kinh tế xanh"
-  },
-  {
-   "title": "Giá heo hơi hôm nay 8.12.2026: Nhiều nơi giảm đến 2.000 đồng - Thanh Niên",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEpGYmMtTFZ1aWNZWk5JRExodmJtZ0NxVWs1aDFwUmRjWV9nYTM4cVFyRm9rOU95WE1wQXJJNnZUY09RY1VyNkxKZUlqd1loZlp1VzF3eUR5dmU4X3JqZURnS1NCRG9pdTNSa1hkNVFsX0plX3gtVklCWkFEWURJdXlYdU1MM01NdHp0SHFyN1Z0UnJ1ZGVjQ3IzLU52QWo2Rmc?oc=5",
-   "date": "2026-12-08",
-   "source": "Thanh Niên"
   },
   {
    "title": "Giá heo hơi 8/12: Miền Bắc, miền Trung giảm về đáy 50.000-51.000 đồng/kg, miền Nam cao nhất 56.000 đồng/kg - Vietnam.vn",
@@ -1486,28 +1486,28 @@
    "source": "Vietnam.vn"
   },
   {
-   "title": "Giá heo hơi hôm nay 7.12: Thấp nhất xuống 51.000 đồng/kg - Laodong.vn",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORlRydXNFQ2VSRGdkUklfUHViaGNCWFI3ZXNLZGdvM1BpOGhhSGxIVm9HazBTMmdzSjk2MVNfNjVYOTVjOThjQVZGWVdlOElhMmw0bjJTUGpFcWd3LW1NaUNScDc1MzhpaXI1QW02NmVlUzg0My1MaWJMX21uSEtHdEpDbkNjSEVsRDdqVTBZemtNejI1VVhkSFBR?oc=5",
-   "date": "2026-12-07",
-   "source": "Laodong.vn"
-  },
-  {
    "title": "Ngày 8/12: Giá heo hơi biến động trái chiều - Thời báo Tài chính Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORVZjQnJOU1h2Wm80LUdCTHVheXp0TGRNdy1HeWs4TnJHd245anVBbnBIQVNGTFR4T1BCLTBheDNXYVJTUktZR3UyWk96N2hQTGpqcXkwV3J1Z2xTbzk0ajh2YlRRZFM5YUZ5QzhCWV9EMk5lOHFOS2IySUJJTl82Nk1MeGIyRWoxYkdKRmJNbkZkQQ?oc=5",
    "date": "2026-12-07",
    "source": "Thời báo Tài chính Việt Nam"
   },
   {
-   "title": "Giá heo hơi hôm nay 8/12: Cao nhất 56.000 đồng/kg - Thuonghieucongluan.com.vn",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSHM5Nm5xRHd5NjR6dWhsUDRHZE5ucjZMa05TeUJ4WWdvblVMOU9ucjlYVDl1blZncmZRSEJSdm10MlNTbnhfbm9uV1Jmd1luVU55QTd5Y2J5al9vRWVfVnY5cXlHdmFTdWJmWnFXU0toOTFjYWhzWE9pOWpFTk5DR3g4Um9zbU01VjdDUVN4QUphS0otenUxZDBjdw?oc=5",
-   "date": "2026-12-07",
-   "source": "Thuonghieucongluan.com.vn"
-  },
-  {
    "title": "Giá heo hơi hôm nay 7/12 /2026: Giá heo hơi tuần qua giảm trên cả ba miền - Tạp chí Doanh nghiệp và Hội nhập",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0JXLXhTYTlEc0tudG9HZzVSSlZUM2JCT0twZ21pcF9jZVo3NGVCYXVrYTVVbV9IVGEwSWktRWRqTkpZNXdCb1NtWlZJM0ZFUGNYYjdQeExHWXhPRjJoYUxzNE1OQU82Mm9JejNWUEZCZkx0dTlOZVVyY0pCOGZQMDVrUEVuMWNjWXY0Z1JEWVZjeERCQmFQRkVnLW9CaXlWVjFCRWNNRFVXTlJlRDc2TjFB?oc=5",
    "date": "2026-12-07",
    "source": "Tạp chí Doanh nghiệp và Hội nhập"
+  },
+  {
+   "title": "Giá heo hơi hôm nay 7.12: Thấp nhất xuống 51.000 đồng/kg - Laodong.vn",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORlRydXNFQ2VSRGdkUklfUHViaGNCWFI3ZXNLZGdvM1BpOGhhSGxIVm9HazBTMmdzSjk2MVNfNjVYOTVjOThjQVZGWVdlOElhMmw0bjJTUGpFcWd3LW1NaUNScDc1MzhpaXI1QW02NmVlUzg0My1MaWJMX21uSEtHdEpDbkNjSEVsRDdqVTBZemtNejI1VVhkSFBR?oc=5",
+   "date": "2026-12-07",
+   "source": "Laodong.vn"
+  },
+  {
+   "title": "Giá heo hơi hôm nay 8/12: Cao nhất 56.000 đồng/kg - Hangthat.vn",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGg2cllDNWxWN3phZkxvX0Y4Y3VXSzFfSWprV0V6ZnhlSnZHT3N4VklSZG1WZW12WHJoYWhXejRuNHNzYktKMGpJSDRMclp0c1gzV2U0RmJiTUpFVmdPNmkxMUwyU3NZUUlFc0dlNlBXNVB2RW0tSkNNZm5oSG1JU05LbjlUeXlWb3V0VXBKM3l6WEZ2SjFuYTJBaWJoNWlqWjAySWxxYw?oc=5",
+   "date": "2026-12-07",
+   "source": "Hangthat.vn"
   },
   {
    "title": "Giá heo hơi hôm nay 7/12: Cả nước duy trì ổn định, cao nhất 56.000 đồng/kg - Tạp chí Thương trường",
@@ -1558,10 +1558,10 @@
    "source": "Thanh Niên"
   },
   {
-   "title": "Giá heo hơi hôm nay 8/12 giảm mạnh 2.000 đồng/kg tại nhiều địa phương ở miền Trung - Việt Nam Mới",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRVZXUTZFNVNaVkRaMTlNbXR1QVAwaWRjT3FCWlp3R2RJWV9oeXNlUlBVUU03X0xfOEZ4NFd6dGpsWWZ4OXVSSW9FcGc0VXlJUG9GZ05LWGtvaEtQa3h3SDdxYjlWeDZXZEp0NUtYd18tNDVPT2Q0VS0wV2w4dzM4MjFPc29XUl9hM1Q3cmU5U2JOZnNrRjZ5ZER5bTdqMjBMZDM3OTlmbVo1OTBaWldGRnpCaTlrTHRQQ3J5M3ZuVQ?oc=5",
+   "title": "Giá heo hơi hôm nay 7/12: Miền Nam giữ mức giá cao nhất - Thể Thao 247",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNk0wME5BZEV6UG1yOFVDYnB4alBEV3FEOFJpREIzWGpnVm5GQ2FiYWZnUmVRb2JkV0JHazBqanJuSkdxQ1dYYS1vaDFyakNSenRvZ1lXMk9oU2I2LUVUd1ZPNTdpLW9pSVg4ZnN1MlE4ajJSZ1JMRVBOX3E1Mkp3dEktTVZjeFktcDhtQ2htQXZFR0N2bEp2T08tUWdEZw?oc=5",
    "date": "2026-12-07",
-   "source": "Việt Nam Mới"
+   "source": "Thể Thao 247"
   },
   {
    "title": "Giá heo hơi hôm nay 7/12/2026: Biến động trái chiều, miền Bắc giảm nhẹ - Vietnam.vn",
@@ -1570,10 +1570,10 @@
    "source": "Vietnam.vn"
   },
   {
-   "title": "Giá heo hơi hôm nay 7/12: Miền Nam giữ mức giá cao nhất - Thể Thao 247",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNk0wME5BZEV6UG1yOFVDYnB4alBEV3FEOFJpREIzWGpnVm5GQ2FiYWZnUmVRb2JkV0JHazBqanJuSkdxQ1dYYS1vaDFyakNSenRvZ1lXMk9oU2I2LUVUd1ZPNTdpLW9pSVg4ZnN1MlE4ajJSZ1JMRVBOX3E1Mkp3dEktTVZjeFktcDhtQ2htQXZFR0N2bEp2T08tUWdEZw?oc=5",
+   "title": "Giá heo hơi hôm nay 8/12 giảm mạnh 2.000 đồng/kg tại nhiều địa phương ở miền Trung - Việt Nam Mới",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRVZXUTZFNVNaVkRaMTlNbXR1QVAwaWRjT3FCWlp3R2RJWV9oeXNlUlBVUU03X0xfOEZ4NFd6dGpsWWZ4OXVSSW9FcGc0VXlJUG9GZ05LWGtvaEtQa3h3SDdxYjlWeDZXZEp0NUtYd18tNDVPT2Q0VS0wV2w4dzM4MjFPc29XUl9hM1Q3cmU5U2JOZnNrRjZ5ZER5bTdqMjBMZDM3OTlmbVo1OTBaWldGRnpCaTlrTHRQQ3J5M3ZuVQ?oc=5",
    "date": "2026-12-07",
-   "source": "Thể Thao 247"
+   "source": "Việt Nam Mới"
   },
   {
    "title": "Giá lợn hơi hôm nay 7/12/2026: Đi ngang, cao nhất 56.000 đồng/kg - Vietnam.vn",
@@ -1646,6 +1646,20 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-08T11:15:17.023Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "  GreenFeed 2026-12-03: 34 tỉnh/thành",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-08T08:31:52.008Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 2 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
@@ -2069,21 +2083,6 @@
   },
   {
    "at": "2026-11-24T23:36:53.032Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 46 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 6 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
-    "  GreenFeed 2026-11-12: 34 tỉnh/thành",
-    "  Không đọc được GreenFeed 2026-02-02",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-11-24T20:51:53.284Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
    "newTables": [],
    "gfNew": 0,
