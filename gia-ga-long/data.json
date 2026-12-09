@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-09T07:43:45.043Z",
-  "lastScan": "2026-12-09T07:43:45.043Z",
+  "updated": "2026-12-09T11:26:34.800Z",
+  "lastScan": "2026-12-09T11:26:34.800Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1435,10 +1435,16 @@
  ],
  "news": [
   {
-   "title": "Vai trò của hệ sinh thái Omics trong phát triển công tác giống vật nuôi ở Việt Nam - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVhFMGdSSEhUQ184OUhWeVNzQVNQZG14ZjIzVUhvMXhQYzR0RTBacDRZU1JMQmk0ckVzeldzT1BZczhZYld5V1U0SkFvZXpOM25XMGQyV0U1RnBSUUtZT2plYWl2NElhYVhidVU3SU5uclJQZTdNeFZjWnhRYUlSUWxQeWRJdEYtdUdNZlEySm1HTlhMd3UxVU01Y1ZVUFRnNHBfeEgtM3B3dw?oc=5",
+   "title": "Giá thịt gà tại Séc có thể tăng vì chi phí leo thang, doanh nghiệp chịu sức ép từ hàng nhập khẩu và các chương trình giảm giá - TAMDA MEDIA",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd3ctbUVGRzFWeWVxNkFuTlU1TVNDZVJOYjF4SHRVYjJtckl1V0FReHFhTG5qQmh2R3BEbjMySThEZC1oZlBEZ0xtbEhONlNRM25hX1YtNVNKSk5XMXp0cnpMMEJnT1ZONERGVUhCUFppSF9WU05OZW5QWW1LaHpCQVQ4NGxDWnBwdE1rRlF3NXJiWnMtSTM0cEdnaFBabjNfLUtVakZYbUhKeHNUdE03QW9Xbnl6UGV3WVY5VWd1VGpqNHJzMEVManNpUTBCQ182TGRpa05BajNxTGRpMUZZ?oc=5",
    "date": "2026-12-09",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
+   "source": "TAMDA MEDIA"
+  },
+  {
+   "title": "Giá trứng gà giảm mạnh tại TP. Hồ Chí Minh - VTVgo",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LLTFQRDRPTVA5eEF3T0lQU05yNDNNaG1LMzZmMzVTSlFtZzFZc3Jsbk9BcGZmVXEtbzlEdU1pSk8?oc=5",
+   "date": "2026-12-09",
+   "source": "VTVgo"
   },
   {
    "title": "Giá heo hơi ngày 9/12: Cả ba miền đồng loạt giảm, nhiều nơi về 50.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
@@ -1447,10 +1453,10 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Giá trứng gà giảm mạnh tại TP. Hồ Chí Minh - VTVgo",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LLTFQRDRPTVA5eEF3T0lQU05yNDNNaG1LMzZmMzVTSlFtZzFZc3Jsbk9BcGZmVXEtbzlEdU1pSk8?oc=5",
-   "date": "2026-12-08",
-   "source": "VTVgo"
+   "title": "Vai trò của hệ sinh thái Omics trong phát triển công tác giống vật nuôi ở Việt Nam - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVhFMGdSSEhUQ184OUhWeVNzQVNQZG14ZjIzVUhvMXhQYzR0RTBacDRZU1JMQmk0ckVzeldzT1BZczhZYld5V1U0SkFvZXpOM25XMGQyV0U1RnBSUUtZT2plYWl2NElhYVhidVU3SU5uclJQZTdNeFZjWnhRYUlSUWxQeWRJdEYtdUdNZlEySm1HTlhMd3UxVU01Y1ZVUFRnNHBfeEgtM3B3dw?oc=5",
+   "date": "2026-12-09",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
    "title": "Hành vi và quan điểm của người tiêu dùng thịt dê ở miền Trung, Việt Nam - Tạp chí Chăn nuôi Việt Nam",
@@ -1465,20 +1471,32 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
+   "title": "Boehringer Ingelheim ghi dấu chặng đường đồng hành hơn 20 năm trên toàn cầu cùng cột mốc hơn 5 tỷ liều INGELVAC CIRCOFLEX - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSWFqcHdfbkJIN0Z6cEVfRGZVWWRLdnlOVzNlYm1qZ3J0WGR5RHcxT0RUVzVvV1FnbTlWQ3FPQUZsSWV2aERRc0hvRGY1eUREZVkwczlGU05tQXpXcmhGenBxblh4eGIxTGtzTW9CU002aTViY0JQYWFCd3cwdU1VSzhadWwxNXRZbjl4Q3VpcDk0VGdYeWkzdGFSR2JLR1VfT2lYRjFuVGctc1RnZzg0RVBucVcwZG1naUdOQWRQNmcwb1AzNmswcEhKYWNKWk9CQVF3UlEyV3RYZXpEeUE?oc=5",
+   "date": "2026-12-08",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "Trứng gà giá rẻ len lỏi đến tận nhà - CafeF",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNmdmR3hBeGlpdDhta0JhTXZFZ0dJWF9ZbGVMRHVnZUVGdUdCQklzb1lMdk9TMElvRVNJVmd6cHRoeUQ0V0NKdkxNS1hvb1VLUWk2MGNRcVFKdlMxZDdVTlJQdFR0Xy1RSDJ0TF8wajgweVJIY2J4d3RUVWZxWDJESg?oc=5",
+   "date": "2026-12-08",
+   "source": "CafeF"
+  },
+  {
    "title": "Giá heo hơi ngày 7/12: Miền Bắc tiếp tục giảm, miền Nam tăng nhẹ - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUxlc3IxZ211S0trM3YyUmc1b0NHWWxwSGE5VXBSUGFMMUpjOXktVUpnRmJ3X3Q4MF9yLTlKbktnVFptaG5HT3FYX3FkSFpKNVdfejZmTU1Jb2FZR3IyZjZ6ejQtc2h5VG9XQXIwWkxkbHlDMTRncHlQTFhZNnJic3FVcVA2alN4RVJqVVhQTQ?oc=5",
    "date": "2026-12-07",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Bệnh hô hấp phức hợp trên heo ngày càng khó kiểm soát: Giải pháp nào cho người chăn nuôi? - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXRIaGR6MGJuVGF5NXcweEc5YzZ0NHlPTzBQWnI1M3h3VUs3cnpVX19ZcnF3aTdGQWtja25RbkxZeDI0R3lrSnRORy16RzRMRmFISGdsOVJhWGFLV2ZTakxpSXdFOVRXSDBNWDc5c1gtVS1mbVh0cmo3MkwtRUhZUUtVUnpRZUtEMmRBRC1EOEN0TmdMOURIWHFkVzBjOW1EbkNSOG0xb08zSXBLV1JwRg?oc=5",
+   "title": "Vai trò của công nghệ Omics trong chọn giống bò sữa - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUk9zTTltWHJpYWxsY2M1cmlNRndtYjlPZk93NDZvLW8yWEZrOWpuT3VHN1Y3V0RXc0ExZm9BQU90ZWFucnQtbUFNejBZQzd4LWZuQ0Y0Z1dqN1R0bG41ZVdXN2xlR0F1dlJvX1lkMTBXNExVbGJqQWZTOUJiM2c0LQ?oc=5",
    "date": "2026-12-07",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Vai trò của công nghệ Omics trong chọn giống bò sữa - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUk9zTTltWHJpYWxsY2M1cmlNRndtYjlPZk93NDZvLW8yWEZrOWpuT3VHN1Y3V0RXc0ExZm9BQU90ZWFucnQtbUFNejBZQzd4LWZuQ0Y0Z1dqN1R0bG41ZVdXN2xlR0F1dlJvX1lkMTBXNExVbGJqQWZTOUJiM2c0LQ?oc=5",
+   "title": "Bệnh hô hấp phức hợp trên heo ngày càng khó kiểm soát: Giải pháp nào cho người chăn nuôi? - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXRIaGR6MGJuVGF5NXcweEc5YzZ0NHlPTzBQWnI1M3h3VUs3cnpVX19ZcnF3aTdGQWtja25RbkxZeDI0R3lrSnRORy16RzRMRmFISGdsOVJhWGFLV2ZTakxpSXdFOVRXSDBNWDc5c1gtVS1mbVh0cmo3MkwtRUhZUUtVUnpRZUtEMmRBRC1EOEN0TmdMOURIWHFkVzBjOW1EbkNSOG0xb08zSXBLV1JwRg?oc=5",
    "date": "2026-12-07",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1531,14 +1549,14 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Viet Nhat Group hợp tác chiến lược với Tập đoàn Muyuan phát triển chương trình thức ăn heo cao sản - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQUw2YkRrZzhGbVYxMGhuRUZQSHlwRGNSZzQ4bk1ZU25iZFdJVF8yb0VZWXZoM2t1YUtKMXpGZkxEMnZvbk5pdFpWNjJPZG5DaTByYlM1MmZfUktJVUZvM1R2SDdxODdET2NUaEVHSEZTdXV5aVVZWEV6YklWQlVfMFBRS3BHOUtSMjFaaXZEQ0hrR3ZReXhHOHhmWWxVYm5CeEpQb05mZGU0dDZsSEl1S0tYazNKSXZrUTNGSkVhUQ?oc=5",
+   "title": "Giá heo hơi ngày 3/12: Miền Bắc giảm đến 2.000 đồng/kg, miền Nam tiếp tục tăng - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbS1TUHZEbTk3bW5hX09VQXBZaWlybEtEOW52RTdSZW5hYkJOa2x6cHZMVkVIbVFOWHYtLUlhUUpENWIwWVdsRkd3MzdTazI1RW55Q2Vwc3NteDVlMGFINUlSZ2hRa0xDQ1dnN05ldGNZQjFKaFEtakxITDRkLTN6dUlHc25mTDJaZjBrNW51NjMweldqc1BIWk4zOWxqblZnN1E?oc=5",
    "date": "2026-12-03",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Giá heo hơi ngày 3/12: Miền Bắc giảm đến 2.000 đồng/kg, miền Nam tiếp tục tăng - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbS1TUHZEbTk3bW5hX09VQXBZaWlybEtEOW52RTdSZW5hYkJOa2x6cHZMVkVIbVFOWHYtLUlhUUpENWIwWVdsRkd3MzdTazI1RW55Q2Vwc3NteDVlMGFINUlSZ2hRa0xDQ1dnN05ldGNZQjFKaFEtakxITDRkLTN6dUlHc25mTDJaZjBrNW51NjMweldqc1BIWk4zOWxqblZnN1E?oc=5",
+   "title": "Viet Nhat Group hợp tác chiến lược với Tập đoàn Muyuan phát triển chương trình thức ăn heo cao sản - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQUw2YkRrZzhGbVYxMGhuRUZQSHlwRGNSZzQ4bk1ZU25iZFdJVF8yb0VZWXZoM2t1YUtKMXpGZkxEMnZvbk5pdFpWNjJPZG5DaTByYlM1MmZfUktJVUZvM1R2SDdxODdET2NUaEVHSEZTdXV5aVVZWEV6YklWQlVfMFBRS3BHOUtSMjFaaXZEQ0hrR3ZReXhHOHhmWWxVYm5CeEpQb05mZGU0dDZsSEl1S0tYazNKSXZrUTNGSkVhUQ?oc=5",
    "date": "2026-12-03",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1609,6 +1627,19 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-09T11:26:34.800Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 23 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 23 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-09T07:43:45.043Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -2001,20 +2032,6 @@
     "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
     "  Không đọc được GreenFeed 2026-02-02",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 16 · câu trích nguồn bổ sung: 8 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-11-25T19:57:39.436Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 15 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 46 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
-    "  Không đọc được GreenFeed 2026-02-02",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 15 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
    ]
   }
  ]
