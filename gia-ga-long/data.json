@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-10T03:04:38.212Z",
-  "lastScan": "2026-12-10T03:04:38.212Z",
+  "updated": "2026-12-10T11:20:19.808Z",
+  "lastScan": "2026-12-10T11:20:19.808Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1452,18 +1452,6 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Giá heo hơi ngày 10/12: Nhiều địa phương xuống dưới 50.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQkhyb2FsbUNucmlSS2MxdV9IWHM2ZDFRREplVjVqSlp4dlZSMEtDTl9QSXVySnlub2JFOTREQ2hXQVV2UTA1UU1fdWRpWmI3ZGJxZzZ2eUZhR0ItUmxGYktTaG8yVlFodFQtT0x2bGJOb2NaWFpMWm5ocFhsSkR0WnU5dnBpeDd6NGlrWmloRER2czA?oc=5",
-   "date": "2026-12-10",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "Thầy giáo dạy Hóa bén duyên với nghề nuôi thỏ, thu nhập 6–10 triệu đồng mỗi tháng - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzRzNGpVU1hpcFJxNkZEVllLRjdIUmJ1SUE3V2xMd0lTektkLWJOSjJURXNWRUF5UmRNSlkxeEVubkRNSURtU3hSZEVRdVJPcHRNR25qaGZaUGlCLVRUOUNzQlVTRzFRal9BVDBXTi1rbnFneFZIUGxYSGxTNVl2eHA5OVAtZkxJcTUzWlBGRHlzdHY4elFRZVptSE1TZzNTZl9JM2tRcw?oc=5",
-   "date": "2026-12-10",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
    "title": "Giá thịt gà tại Séc có thể tăng vì chi phí leo thang, doanh nghiệp chịu sức ép từ hàng nhập khẩu và các chương trình giảm giá - TAMDA MEDIA",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd3ctbUVGRzFWeWVxNkFuTlU1TVNDZVJOYjF4SHRVYjJtckl1V0FReHFhTG5qQmh2R3BEbjMySThEZC1oZlBEZ0xtbEhONlNRM25hX1YtNVNKSk5XMXp0cnpMMEJnT1ZONERGVUhCUFppSF9WU05OZW5QWW1LaHpCQVQ4NGxDWnBwdE1rRlF3NXJiWnMtSTM0cEdnaFBabjNfLUtVakZYbUhKeHNUdE03QW9Xbnl6UGV3WVY5VWd1VGpqNHJzMEVManNpUTBCQ182TGRpa05BajNxTGRpMUZZ?oc=5",
    "date": "2026-12-09",
@@ -1474,12 +1462,6 @@
    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LLTFQRDRPTVA5eEF3T0lQU05yNDNNaG1LMzZmMzVTSlFtZzFZc3Jsbk9BcGZmVXEtbzlEdU1pSk8?oc=5",
    "date": "2026-12-09",
    "source": "VTVgo"
-  },
-  {
-   "title": "Giá heo hơi ngày 9/12: Cả ba miền đồng loạt giảm, nhiều nơi về 50.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaWVjN2U4RlN0OXQwejJjSXIzWGdYcWVUMlVrQS1GN2VfdV8xVTU4Sl9LcXl5OGh1eXpXLWxkbXNUOF85VWZrNEVwRGNIQV92cjhqWkRvdFhvUWE0d0R4YTRiRDZkVVBmb08wTTNoaF9aMXNqSUxwLUhaRUczLWo2RFl4R1dPR0VlTkppY0h0VGt3QUZhYnZkU1RGUFZ4TzR3?oc=5",
-   "date": "2026-12-09",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
    "title": "Vai trò của hệ sinh thái Omics trong phát triển công tác giống vật nuôi ở Việt Nam - Tạp chí Chăn nuôi Việt Nam",
@@ -1502,6 +1484,12 @@
   {
    "title": "Boehringer Ingelheim ghi dấu chặng đường đồng hành hơn 20 năm trên toàn cầu cùng cột mốc hơn 5 tỷ liều INGELVAC CIRCOFLEX - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSWFqcHdfbkJIN0Z6cEVfRGZVWWRLdnlOVzNlYm1qZ3J0WGR5RHcxT0RUVzVvV1FnbTlWQ3FPQUZsSWV2aERRc0hvRGY1eUREZVkwczlGU05tQXpXcmhGenBxblh4eGIxTGtzTW9CU002aTViY0JQYWFCd3cwdU1VSzhadWwxNXRZbjl4Q3VpcDk0VGdYeWkzdGFSR2JLR1VfT2lYRjFuVGctc1RnZzg0RVBucVcwZG1naUdOQWRQNmcwb1AzNmswcEhKYWNKWk9CQVF3UlEyV3RYZXpEeUE?oc=5",
+   "date": "2026-12-08",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "VIFTA: Mở rộng cơ hội cho thủy sản, nông sản Việt Nam vào Israel - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLS1EajZGRU5wdmxEM3NhRmZReG5GOExSRW5YOXUwVXM5YjJZazg0OGdxNFhSVnlXMEJYSHA1UTNUQVJzbTAySktzVXRWVURIVnBmZ2RFY1JEa2VZTHJMYmdtRVIxQlJtTDhfdVhIN2JTU1A1S3NFQTgyUnNObi1wdU83dWxodnhHR1hnV1B1Yw?oc=5",
    "date": "2026-12-08",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1557,12 +1545,6 @@
    "title": "Chuyển đổi hệ thống nông nghiệp – thực phẩm: Nỗ lực toàn cầu và bài học từ Trung Quốc - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUkxXdXZTX3hiQ29CeFV0SUpaZHhDX2dMemxsdlV0Q3U4ejlBamQ5UUJvQnlZRHJ2clVUdmp2Q1lvcFZYT04tR09HLWtnZzFYZ1djb1ZFbWdnRlAyaU1Kbk9fMjl2SnVkMG5nTzJUX0hYOWVXNEkzSEZQNElGR1FsZV9kdjkzM2hRd2NhMkZQYVFZQkhVbWJWcUVZYWJSTmZucXVJWXI4R3F1dw?oc=5",
    "date": "2026-12-04",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "Dấu ấn Hội Chăn nuôi Việt Nam trên diễn đàn khoa học quốc tế - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdGQ5VXppS3hkRU9Sc2Z2bExva0QyUXg5NGZId0NqcFVLOXlfR3Q0WmxyUkNVVThpZnZpLWU0X0hTX0VSRG5zdzZvVHZLWFNyOUprQXd0cFlwMXllU1dDV1VUNG5HTU1GTHV6VzdKcDU5NEtrN01BeEZiNXJxTHZ4RHBmeWhBTk9ja2RLNg?oc=5",
-   "date": "2026-12-03",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
@@ -1644,6 +1626,19 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-10T11:20:19.808Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 48 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-10T03:04:38.212Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 24 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -2035,20 +2030,6 @@
     "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
     "  Không đọc được GreenFeed 2026-02-02",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-11-27T05:07:35.617Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 16 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 46 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
-    "  Không đọc được GreenFeed 2026-02-02",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 16 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
    ]
   }
  ]
