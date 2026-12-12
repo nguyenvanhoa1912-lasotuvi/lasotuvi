@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-11T12:06:57.302Z",
-  "lastScan": "2026-12-11T12:06:57.302Z",
+  "updated": "2026-12-12T12:21:25.326Z",
+  "lastScan": "2026-12-12T12:21:25.326Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1446,6 +1446,12 @@
  ],
  "news": [
   {
+   "title": "Giá trứng gà giảm mạnh tại TP. Hồ Chí Minh - VTVgo",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LLTFQRDRPTVA5eEF3T0lQU05yNDNNaG1LMzZmMzVTSlFtZzFZc3Jsbk9BcGZmVXEtbzlEdU1pSk8?oc=5",
+   "date": "2026-12-11",
+   "source": "VTVgo"
+  },
+  {
    "title": "Giá sản phẩm chăn nuôi (giá tại trại) cả nước ngày 08/12/2026 - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaUlMd2lrQ01HenhraEJWTHotMEpVWk1QNDkzRFhkeW5tMzNjVS1MaFJNQ2Q5VGxIc3JsUXg0YmRvLW4tRkxXcjZ1ajFCQ3hvVmplNkZ4a2plSjlTSTF2dktCbW9WT2xSRGxwY3d1XzI3cER0Sk9uX2E4S0s1bXZ5QmlDZXotb2pDV2Vr?oc=5",
    "date": "2026-12-10",
@@ -1458,16 +1464,16 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Thầy giáo dạy Hóa bén duyên với nghề nuôi thỏ, thu nhập 6–10 triệu đồng mỗi tháng - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzRzNGpVU1hpcFJxNkZEVllLRjdIUmJ1SUE3V2xMd0lTektkLWJOSjJURXNWRUF5UmRNSlkxeEVubkRNSURtU3hSZEVRdVJPcHRNR25qaGZaUGlCLVRUOUNzQlVTRzFRal9BVDBXTi1rbnFneFZIUGxYSGxTNVl2eHA5OVAtZkxJcTUzWlBGRHlzdHY4elFRZVptSE1TZzNTZl9JM2tRcw?oc=5",
+   "title": "De Heus đồng hành cùng người chăn nuôi nâng cao hiệu quả chăn nuôi heo từ di truyền đến dinh dưỡng - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSHNSdnRCSng0N3pKVWcxSUxlNTJDYXp3VTJJS3Z5YXZqRTU3aGF3SjNrR1RYaTB0OHl6WFZZUmpOcEw1LUVuRkxCbmw1UGhLbnlKS093c3lvOWZ4WnZnSThoMWxpOWZtYUllWWgwdUR1blN2b1lha1hhRUpoQi1jbWtpT1hQeGd2aHM3RG5vU0VaVG9wdE9oZDFQWEhKTnFCSUJkRVlZdzFjUGpmeC1qeUVrQkpFeVRFTGE3TUZGSQ?oc=5",
    "date": "2026-12-10",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Giá trứng gà giảm mạnh tại TP. Hồ Chí Minh - VTVgo",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LLTFQRDRPTVA5eEF3T0lQU05yNDNNaG1LMzZmMzVTSlFtZzFZc3Jsbk9BcGZmVXEtbzlEdU1pSk8?oc=5",
-   "date": "2026-12-09",
-   "source": "VTVgo"
+   "title": "Thầy giáo dạy Hóa bén duyên với nghề nuôi thỏ, thu nhập 6–10 triệu đồng mỗi tháng - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzRzNGpVU1hpcFJxNkZEVllLRjdIUmJ1SUE3V2xMd0lTektkLWJOSjJURXNWRUF5UmRNSlkxeEVubkRNSURtU3hSZEVRdVJPcHRNR25qaGZaUGlCLVRUOUNzQlVTRzFRal9BVDBXTi1rbnFneFZIUGxYSGxTNVl2eHA5OVAtZkxJcTUzWlBGRHlzdHY4elFRZVptSE1TZzNTZl9JM2tRcw?oc=5",
+   "date": "2026-12-10",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
    "title": "Vai trò của hệ sinh thái Omics trong phát triển công tác giống vật nuôi ở Việt Nam - Tạp chí Chăn nuôi Việt Nam",
@@ -1482,8 +1488,8 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Boehringer Ingelheim ghi dấu chặng đường đồng hành hơn 20 năm trên toàn cầu cùng cột mốc hơn 5 tỷ liều INGELVAC CIRCOFLEX - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSWFqcHdfbkJIN0Z6cEVfRGZVWWRLdnlOVzNlYm1qZ3J0WGR5RHcxT0RUVzVvV1FnbTlWQ3FPQUZsSWV2aERRc0hvRGY1eUREZVkwczlGU05tQXpXcmhGenBxblh4eGIxTGtzTW9CU002aTViY0JQYWFCd3cwdU1VSzhadWwxNXRZbjl4Q3VpcDk0VGdYeWkzdGFSR2JLR1VfT2lYRjFuVGctc1RnZzg0RVBucVcwZG1naUdOQWRQNmcwb1AzNmswcEhKYWNKWk9CQVF3UlEyV3RYZXpEeUE?oc=5",
+   "title": "VIFTA: Mở rộng cơ hội cho thủy sản, nông sản Việt Nam vào Israel - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLS1EajZGRU5wdmxEM3NhRmZReG5GOExSRW5YOXUwVXM5YjJZazg0OGdxNFhSVnlXMEJYSHA1UTNUQVJzbTAySktzVXRWVURIVnBmZ2RFY1JEa2VZTHJMYmdtRVIxQlJtTDhfdVhIN2JTU1A1S3NFQTgyUnNObi1wdU83dWxodnhHR1hnV1B1Yw?oc=5",
    "date": "2026-12-08",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1500,21 +1506,15 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Bệnh hô hấp phức hợp trên heo ngày càng khó kiểm soát: Giải pháp nào cho người chăn nuôi? - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXRIaGR6MGJuVGF5NXcweEc5YzZ0NHlPTzBQWnI1M3h3VUs3cnpVX19ZcnF3aTdGQWtja25RbkxZeDI0R3lrSnRORy16RzRMRmFISGdsOVJhWGFLV2ZTakxpSXdFOVRXSDBNWDc5c1gtVS1mbVh0cmo3MkwtRUhZUUtVUnpRZUtEMmRBRC1EOEN0TmdMOURIWHFkVzBjOW1EbkNSOG0xb08zSXBLV1JwRg?oc=5",
-   "date": "2026-12-07",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
    "title": "Ngành thức ăn chăn nuôi đối mặt áp lực chi phí, chuyển hướng cạnh tranh trong năm 2027 - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGlRdEFwRUtXWFZSSXVBXzRXVkVTaDhmVVVDOE84SjQ3N09aWU9xeUdUSXJFa05wWlFqalNfQk91Z3dtRlB3V2tfcG5RWFRxa3RnaW5tVUcwTGlrT19zWXpETzJLZS0tdEM0dnpleEZFaGpxREl4aTNpTzhmMjRjZ3l3bXhpd2ZhV1BPWWZGRG1ydzhCTHpZOUNmdnkwOXNVb2IzcjNtMWxPUFh1NUE?oc=5",
    "date": "2026-12-07",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Nghệ An: Dịch tả lợn châu Phi xuất hiện chủ yếu ở chăn nuôi nhỏ lẻ - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0lUbDdmRmtpVFZVVXhpMFc3RTVjQ0dzZ2RuSE13SEl2cHJfZm9XcGZMczE0QjVEYmpiV2pZZW9sSzZsbTFnVXdtbjRMOU1neXlrZFgyM1dCbldNM2k5djFjX1Z6c0JsRWV5SElnRm9mUllOWnJVWWZuM2pDMjNSdXBTaTBobjhmUGRackoyM0NxQmc?oc=5",
-   "date": "2026-12-05",
+   "title": "Bệnh hô hấp phức hợp trên heo ngày càng khó kiểm soát: Giải pháp nào cho người chăn nuôi? - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXRIaGR6MGJuVGF5NXcweEc5YzZ0NHlPTzBQWnI1M3h3VUs3cnpVX19ZcnF3aTdGQWtja25RbkxZeDI0R3lrSnRORy16RzRMRmFISGdsOVJhWGFLV2ZTakxpSXdFOVRXSDBNWDc5c1gtVS1mbVh0cmo3MkwtRUhZUUtVUnpRZUtEMmRBRC1EOEN0TmdMOURIWHFkVzBjOW1EbkNSOG0xb08zSXBLV1JwRg?oc=5",
+   "date": "2026-12-07",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
@@ -1578,6 +1578,19 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-12T12:21:25.326Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 48 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-11T12:06:57.302Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -1966,20 +1979,6 @@
     "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
     "  Không đọc được GreenFeed 2026-02-02",
     "Bảng giá mới: 2026-12-01 · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-11-30T04:17:53.378Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 15 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 46 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
-    "  Không đọc được GreenFeed 2026-02-02",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 15 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
    ]
   }
  ]
