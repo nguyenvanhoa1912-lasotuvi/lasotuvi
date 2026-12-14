@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-13T10:03:32.533Z",
-  "lastScan": "2026-12-13T10:03:32.533Z",
+  "updated": "2026-12-14T10:50:58.492Z",
+  "lastScan": "2026-12-14T10:50:58.492Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1315,6 +1315,28 @@
    33750,
    50143,
    32429
+  ],
+  [
+   "2026-12-07",
+   53103,
+   49462,
+   52500,
+   32278,
+   31429,
+   32500,
+   51679,
+   33000
+  ],
+  [
+   "2026-12-10",
+   54172,
+   48615,
+   53167,
+   32139,
+   32000,
+   32500,
+   51857,
+   33786
   ]
  ],
  "refs": [
@@ -1446,22 +1468,22 @@
  ],
  "news": [
   {
+   "title": "Cardilean: Quầy thịt nạc hơn, lợi nhuận cao hơn - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WWGpyMHViV2hFUl84VnZXczBMNnl6RzU3U2JJTE5MVG91SHVTRUJTUjNPTnoteUd2eDcyb3luUGppTXo4bDdQWHVUWWc0YXctQUF2em5aTFpKYnk4R3J4WUc4X3JHT1ZMWkVOZlhQNWtzVHp0NEZfWg?oc=5",
+   "date": "2026-12-14",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "Giá heo hơi ngày 12/12: Áp lực giảm lan rộng, nhiều địa phương duy trì mức 49.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEtQSldydC1STXZMd0tPdkhxNVNzNk9UNVpVejZKLW4zYnNZRkJtRlFudUQwZ1ZMbXlNR2V4cU5GZzZEY3htWmV3NTFndUJTSGM2UVVoSS1La1BMSHBYWEdUUUpaNG9WNFZjV19Rak5VS2xBMDlCSnZTNzdJRnR2dXlNR1NjZDhDemRodENUYzFQWDRUMVVNaXpVMlZucElLLWduMnVWQklDQXlpRGVwUA?oc=5",
+   "date": "2026-12-12",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
    "title": "Giá trứng gà giảm mạnh tại TP. Hồ Chí Minh - VTVgo",
    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LLTFQRDRPTVA5eEF3T0lQU05yNDNNaG1LMzZmMzVTSlFtZzFZc3Jsbk9BcGZmVXEtbzlEdU1pSk8?oc=5",
    "date": "2026-12-11",
    "source": "VTVgo"
-  },
-  {
-   "title": "Đón đọc Tạp chí Chăn nuôi Việt Nam số tháng 12 năm 2026 - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcm1hdlNvNU82VmVDeHFjQmNOSUttcWJZVnZqazVROGNTVWRHOU1xNk1XNHZNTFZqWFZ3cDZaUm5TRmo2a1hLVmhxM2NZb2RPS25UUWZGYWxNZXlFbnhFWDJYNmdFYUFBTXFNVi1LV1ZjTzY0NVRiVlRaQ01WcUdJeFJMTlBlZw?oc=5",
-   "date": "2026-12-11",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "Gắn chuyển đổi số với nâng cao năng lực phòng bệnh - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jS3lmVHdJMWpZQ28wcFR5WjQ0WUkzTXVpSzNvTHN0eWphM29uRDJSalhuMGVJelVRVlVLVG5QWEN1ckhKNVpkRXNQYXcta0lQZ21nUi1iRGx5bWlFb2kzVnpKeGFyRmpldWpGUXhIOWVoUUs0Nm1qVXJ5VkZuYlU?oc=5",
-   "date": "2026-12-11",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
    "title": "Giá sản phẩm chăn nuôi (giá tại trại) cả nước ngày 08/12/2026 - Tạp chí Chăn nuôi Việt Nam",
@@ -1510,24 +1532,6 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNmdmR3hBeGlpdDhta0JhTXZFZ0dJWF9ZbGVMRHVnZUVGdUdCQklzb1lMdk9TMElvRVNJVmd6cHRoeUQ0V0NKdkxNS1hvb1VLUWk2MGNRcVFKdlMxZDdVTlJQdFR0Xy1RSDJ0TF8wajgweVJIY2J4d3RUVWZxWDJESg?oc=5",
    "date": "2026-12-08",
    "source": "CafeF"
-  },
-  {
-   "title": "Vai trò của công nghệ Omics trong chọn giống bò sữa - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUk9zTTltWHJpYWxsY2M1cmlNRndtYjlPZk93NDZvLW8yWEZrOWpuT3VHN1Y3V0RXc0ExZm9BQU90ZWFucnQtbUFNejBZQzd4LWZuQ0Y0Z1dqN1R0bG41ZVdXN2xlR0F1dlJvX1lkMTBXNExVbGJqQWZTOUJiM2c0LQ?oc=5",
-   "date": "2026-12-07",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "Bệnh hô hấp phức hợp trên heo ngày càng khó kiểm soát: Giải pháp nào cho người chăn nuôi? - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXRIaGR6MGJuVGF5NXcweEc5YzZ0NHlPTzBQWnI1M3h3VUs3cnpVX19ZcnF3aTdGQWtja25RbkxZeDI0R3lrSnRORy16RzRMRmFISGdsOVJhWGFLV2ZTakxpSXdFOVRXSDBNWDc5c1gtVS1mbVh0cmo3MkwtRUhZUUtVUnpRZUtEMmRBRC1EOEN0TmdMOURIWHFkVzBjOW1EbkNSOG0xb08zSXBLV1JwRg?oc=5",
-   "date": "2026-12-07",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "Giá cả đầu ngày: Gà ta 130.000 đồng/kg, chanh vàng Trung Quốc giảm giá, hàng Úc đua khuyến mãi - Báo Tuổi Trẻ",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaDJMelhXT1dmM05SSmJrQ3NpMzVfN0hCTTBlVlpFQ2RSMkctVXpWWmk1WW5RRGgtTGNoZVdzLXJIMFJla2xoX2ZTcmFvdER0Y216VnVKZkYtakNvMk9xemIxSVl1MGFtTWQ0Mnl1Zkw2LVB1OUFZcFVWREljVTU5b0hoVWJ0bWcwdVBMMWVtTVB1VVdTbWVrc0NMNTJtbXpHaGtsZ0RMYllHRHBvLTJ3TEhKcjZSRl96bmZEUFpjRk5pdnU5WDA0N3g4OVk?oc=5",
-   "date": "2026-11-30",
-   "source": "Báo Tuổi Trẻ"
   }
  ],
  "mentions": [
@@ -1584,6 +1588,19 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-14T10:50:58.492Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 2 ngày · tin: 11 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 2,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 48 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
+    "Bảng giá mới: không · GreenFeed mới: 2 ngày · tin: 11 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-13T10:03:32.533Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 14 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -1967,20 +1984,6 @@
     "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
     "  Không đọc được GreenFeed 2026-02-02",
     "Bảng giá mới: không · GreenFeed mới: 1 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-01T16:08:21.464Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 1",
-    "  Không đọc được GreenFeed 2026-02-02",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
    ]
   }
  ]
