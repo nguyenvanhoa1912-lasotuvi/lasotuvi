@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-15T16:59:47.284Z",
-  "lastScan": "2026-12-15T16:59:47.284Z",
+  "updated": "2026-12-15T19:50:24.931Z",
+  "lastScan": "2026-12-15T19:50:24.931Z",
   "note": "Chuỗi chính: heo thịt hơi tại trại – bảng giá sản phẩm chăn nuôi cả nước (channuoivietnam.com / Tạp chí Chăn nuôi VN), giá ngày. gf: GreenFeed – cột HEO HƠI bình quân vùng (Nam = Đông Nam Bộ, thêm Tây Nam Bộ) và cột HEO GREENFEED. Số đ/kg.",
   "origin": {
    "2026-10-13": "cnvn",
@@ -1542,6 +1542,12 @@
    "source": "Tạp chí Doanh nghiệp và Hội nhập"
   },
   {
+   "title": "Giá heo hơi hôm nay 14.12.2026: Tạm ngưng đà giảm - Thanh Niên",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFd3MXpPa1Y1RlVBLUYzeTFjZlBQd2xvR2R4UEk0RmplY2RvdjdvLWx4dmRXMFhGUk9ucUUyUWpHZ0lKTkQ1VjZ5WGlxQXdQSHIxREFDbjd3blZHaDFMQzZUb3poQnJwSnd4UUE3ZGlWbWJ6aDA2Q3AzaGs5MVpMc1g3ZnN4R1c0YzhkRklibkpNbktW?oc=5",
+   "date": "2026-12-14",
+   "source": "Thanh Niên"
+  },
+  {
    "title": "Giá heo hơi hôm nay 14/12: Lao dốc cả ba miền, Đồng Nai giữ mức cao nhất 54.000 đồng/kg - Tạp chí Thương trường",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdDRQQUlRQXhWSkZTTXZ3S3lPRzhfbUZhTUVyN2ZNWUVNa3hqOGhjWlhiT3R3ZzBTWnUxWHFPT3c1cTJlMFlOUXBsaGRuRmFsaUpGdUVDN3hiQkgydlJqNXhZMDlOdlh3WXFwY1NkeFhWQWVReG81d2dXWE5FNkg4d3RVbXd6TUNWdTVSc0FpSk9PTkJBRTR1dlZKOEtNVkphNGlPMUdhLVFJOWlfV3lOMDRVcHNvTlI4TERJdFZGWjVtNm9SNXc?oc=5",
    "date": "2026-12-14",
@@ -1602,22 +1608,16 @@
    "source": "Việt Nam Mới"
   },
   {
-   "title": "Giá heo hơi hôm nay 14/12: Chờ bảng giá mới đầu tuần - Thể Thao 247",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmZFbWlwd2RfX2hiZ2FuRjROQnVTbVZVdEt6VnB2SkRqdGVuZko0cVA1c3QyOWJqVE9rZGwwYXZNRTZ0X245b1JnZXZBQkdPc3lpaUZETnpmS2o2WW51M3RuWWhEeU5sOU54T0ltS1pVcm1EVmhETGFpdk1CcmVJLXY5N0lGT3RzZmdOR3lZMHpiVGNLSG5SZWRhOA?oc=5",
-   "date": "2026-12-14",
-   "source": "Thể Thao 247"
-  },
-  {
    "title": "Giá heo hơi hôm nay 14/12: Thị trường chững lại sau tuần giảm giá liên tiếp trên diện rộng - Vietnam.vn",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUZ4UTI0akcyN05tcE5kcXJObTJQNF8zNUl0dW9uR3JKNTltb2dBZlBPcUJqT3RVckhHLU9IMG8yM0VzYmVmSzVDaUwyNXBrbmdmdERNWEJDRG5sRDBaZVFVVl84QVVHR0MtbzBMSXZ4eUlpSFNZdXd3ZzJ0Vk50NWpBUkZnLUpsUjJtOFRNVkRrSG5rNzdJRDN1VlA2UU9CSlBiVFNsZFBobVRWWWxZOUxn?oc=5",
    "date": "2026-12-14",
    "source": "Vietnam.vn"
   },
   {
-   "title": "Giá heo hơi hôm nay 14.12.2026: Tạm ngưng đà giảm - Thanh Niên",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFd3MXpPa1Y1RlVBLUYzeTFjZlBQd2xvR2R4UEk0RmplY2RvdjdvLWx4dmRXMFhGUk9ucUUyUWpHZ0lKTkQ1VjZ5WGlxQXdQSHIxREFDbjd3blZHaDFMQzZUb3poQnJwSnd4UUE3ZGlWbWJ6aDA2Q3AzaGs5MVpMc1g3ZnN4R1c0YzhkRklibkpNbktW?oc=5",
+   "title": "Giá heo hơi hôm nay 14/12: Chờ bảng giá mới đầu tuần - Thể Thao 247",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmZFbWlwd2RfX2hiZ2FuRjROQnVTbVZVdEt6VnB2SkRqdGVuZko0cVA1c3QyOWJqVE9rZGwwYXZNRTZ0X245b1JnZXZBQkdPc3lpaUZETnpmS2o2WW51M3RuWWhEeU5sOU54T0ltS1pVcm1EVmhETGFpdk1CcmVJLXY5N0lGT3RzZmdOR3lZMHpiVGNLSG5SZWRhOA?oc=5",
    "date": "2026-12-14",
-   "source": "Thanh Niên"
+   "source": "Thể Thao 247"
   }
  ],
  "mentions": [
@@ -1684,6 +1684,20 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-15T19:50:24.931Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "  GreenFeed 2026-12-10: 34 tỉnh/thành",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-15T16:59:47.284Z",
    "summary": "Bảng giá mới: 2026-12-15 · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
@@ -2100,21 +2114,6 @@
     "  GreenFeed 2026-11-26: 34 tỉnh/thành",
     "HTTP 429 https://news.google.com/rss/search?q=%22gi%C3%A1+heo+h%C6%A1i%22+OR+%22gi%C3%A1+l%E1%BB%A3n+h%C6%A1i%22+when:7d&hl=vi&gl=VN&ceid=VN:vi",
     "Bảng giá mới: không · GreenFeed mới: 1 ngày · tin: 1 · câu trích nguồn bổ sung: 9 · lỗi tải: 1"
-   ]
-  },
-  {
-   "at": "2026-12-02T08:13:03.651Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 1 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 1,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
-    "  GreenFeed 2026-11-26: 34 tỉnh/thành",
-    "  Không đọc được GreenFeed 2026-02-02",
-    "Bảng giá mới: không · GreenFeed mới: 1 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
    ]
   }
  ]
