@@ -2,7 +2,7 @@
  "meta": {
   "version": 1,
   "updated": "2026-12-16T20:00:49.115Z",
-  "lastScan": "2026-12-16T20:00:49.115Z",
+  "lastScan": "2026-12-16T20:01:43.540Z",
   "note": "Chuỗi chính: heo thịt hơi tại trại – bảng giá sản phẩm chăn nuôi cả nước (channuoivietnam.com / Tạp chí Chăn nuôi VN), giá ngày. gf: GreenFeed – cột HEO HƠI bình quân vùng (Nam = Đông Nam Bộ, thêm Tây Nam Bộ) và cột HEO GREENFEED. Số đ/kg.",
   "origin": {
    "2026-10-13": "cnvn",
@@ -1685,6 +1685,21 @@
  ],
  "log": [
   {
+   "at": "2026-12-16T20:01:43.540Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 1",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 1,
+   "detail": [
+    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "  GreenFeed 2026-12-10: 34 tỉnh/thành",
+    "HTTP 429 https://news.google.com/rss/search?q=%22gi%C3%A1+b%C3%B2+h%C6%A1i%22+OR+%22gi%C3%A1+tr%C3%A2u+b%C3%B2%22+when:30d&hl=vi&gl=VN&ceid=VN:vi",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 1"
+   ]
+  },
+  {
    "at": "2026-12-16T20:00:49.115Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
    "newTables": [],
@@ -2094,21 +2109,6 @@
     "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
     "  GreenFeed 2026-11-26: 34 tỉnh/thành",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-03T22:16:34.732Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 1 · câu trích nguồn bổ sung: 9 · lỗi tải: 1",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 1,
-   "detail": [
-    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
-    "  GreenFeed 2026-11-26: 34 tỉnh/thành",
-    "HTTP 429 https://news.google.com/rss/search?q=%22gi%C3%A1+heo+h%C6%A1i%22+OR+%22gi%C3%A1+l%E1%BB%A3n+h%C6%A1i%22+when:7d&hl=vi&gl=VN&ceid=VN:vi",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 1 · câu trích nguồn bổ sung: 9 · lỗi tải: 1"
    ]
   }
  ]
