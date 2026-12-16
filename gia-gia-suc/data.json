@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-16T10:17:17.698Z",
-  "lastScan": "2026-12-16T10:17:17.698Z",
+  "updated": "2026-12-16T14:49:52.977Z",
+  "lastScan": "2026-12-16T14:49:52.977Z",
   "note": "Chuỗi chính: heo thịt hơi tại trại – bảng giá sản phẩm chăn nuôi cả nước (channuoivietnam.com / Tạp chí Chăn nuôi VN), giá ngày. gf: GreenFeed – cột HEO HƠI bình quân vùng (Nam = Đông Nam Bộ, thêm Tây Nam Bộ) và cột HEO GREENFEED. Số đ/kg.",
   "origin": {
    "2026-10-13": "cnvn",
@@ -1500,16 +1500,28 @@
    "source": "Tạp chí Thương trường"
   },
   {
+   "title": "Dự báo giá heo hơi ngày 17/12: Sẽ tiếp tục nhích tăng - VietnamBiz",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzZ2ZFhhODBQYUg4dWlCT242cUluX0dsdThHU214OGl6REFxek82U2hRRDhYTTYwNldYWER4S1pNTkhvSmxRc2lJM3JCdnpOdzFKXy12aFZQRHFfT1pjRXZxYlgwNHo5SmFlcHIxNXlwLTVHYzlHb2dpU3pCU3pud3NBaWRXQ3J0RDI4dkkyUVVra29tV2tfTnNqWQ?oc=5",
+   "date": "2026-12-16",
+   "source": "VietnamBiz"
+  },
+  {
+   "title": "Giá heo hơi hôm nay 16/12: Miền Bắc tăng tới 2.000 đồng/kg - Thể Thao 247",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUXFOUFBWajN1ZUFkTFNtdnlnOUNjeVEwbEJ3aGZDeUstbUprNW5GQXgwUkJlTjQ2ZGhYSHltaXR2UTM4cU1Ja2hJcHQ5MnVwZEEzYl9MSVlxbFZVejVDeVVuUkI4TW95WFM0QXQweDR1Rjd3NDBhcjF0VFlfQVVLX3ZPQm5fb3hIaTJST3d2NTNabF84SzRaQlZ0RklyaVdFWWc?oc=5",
+   "date": "2026-12-16",
+   "source": "Thể Thao 247"
+  },
+  {
    "title": "Giá heo hơi hôm nay 16/12: 15 địa phương đồng loạt tăng giá, giao dịch trong khoảng 49.000-54.000 đồng/kg - Vietnam.vn",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUll3U3pxYmdDUDY3WXNHdjNndTByRmltc2Y2T0w5cnVoSTY4NDdzTWlud0VmRUJZQjQ1RGZxWVpCSUpZc0kxTTh4UExJMTBzY3o5UFZKdTJlN3hmVl9RRDlzTU9XU0xXY05nNUgzLU8zN2x1cXkwei11dUNsWERsSlcwRGNyYmp3Mk5wZFJoLXRpQkh0N3hRUkd3WUhxQ1h4S1V4dGdMcWEzQ0dPeENGVXNsVjNJQmtuSy1Uckc0Y0d0Rklt?oc=5",
    "date": "2026-12-16",
    "source": "Vietnam.vn"
   },
   {
-   "title": "Ngày 16/12: Giá heo hơi tại miền Bắc bất ngờ tăng lại - Thời báo Tài chính Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXY0V181eGk0NzRFMHFCcHloUV9pSVFnc2oteXJFTmtDSGlFUXB5cjF2RTN6azZKZVJxVUlPOTNpQUJyR19zOUdVSERVRm5FbXFmdnl0RkU1UWRTenVfbmU3TDFkUFBENGl4VXpJU3k5UnNyblFxVlZ6WDFEVU00UFBaTUNGOFh4Q1lZUl82T3NiSmpvNDY2bUphT0hvTjA?oc=5",
-   "date": "2026-12-15",
-   "source": "Thời báo Tài chính Việt Nam"
+   "title": "Giá lợn hơi hôm nay 16/12: Miền Bắc và Bắc Trung Bộ tăng 1.000 - 2.000 đồng/kg - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDZFV2pqejhkWE95UUI4eW1ncEZMWDhuN1BCeDBVRnFzSTJ2eVA5eEdRVzh2VE55UjhzOVVESTBhYmNsVWlfazJ3QzRqNnhBbVFJQ3lXamJwazlOcDBSa1M1Sm5lUUt4cFpGOHFrR2UyVXdfckJpbHpCSkQ3am1tRWpOTmlhZmVHWGpfT0RMdkFXT2N2anBhX1BlRlQ1NG8?oc=5",
+   "date": "2026-12-16",
+   "source": "Vietnam.vn"
   },
   {
    "title": "Giá heo hơi hôm nay 15.12: Thấp nhất ở mức 48.000 đồng/kg - Laodong.vn",
@@ -1518,16 +1530,22 @@
    "source": "Laodong.vn"
   },
   {
-   "title": "Giá heo hơi hôm nay 15.12.2026: Bất ngờ khởi sắc - Thanh Niên",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa2NKXzEweHBkNHREbHJzWkFTU3JzQzFMLVh6X3VEX212VUNza2FfcW5HYjl5UF96dG5ocFdnUVAtME5iRUk4TkFxWktUUmY4eXZrUU9mZks1WVk5SlZPdmdwT0lFR2VrQjZTemdnS3dHYVlqWkNsREpoTlItc2Z6OUhpamVBWk9jV2oxMkg1TC1tZw?oc=5",
+   "title": "Ngày 16/12: Giá heo hơi tại miền Bắc bất ngờ tăng lại - Thời báo Tài chính Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXY0V181eGk0NzRFMHFCcHloUV9pSVFnc2oteXJFTmtDSGlFUXB5cjF2RTN6azZKZVJxVUlPOTNpQUJyR19zOUdVSERVRm5FbXFmdnl0RkU1UWRTenVfbmU3TDFkUFBENGl4VXpJU3k5UnNyblFxVlZ6WDFEVU00UFBaTUNGOFh4Q1lZUl82T3NiSmpvNDY2bUphT0hvTjA?oc=5",
    "date": "2026-12-15",
-   "source": "Thanh Niên"
+   "source": "Thời báo Tài chính Việt Nam"
   },
   {
    "title": "Giá heo hơi hôm nay 15/12 /2026: Giá heo hơi đi ngang trên cả nước, cao nhất 54.000 đồng/kg - Tạp chí Doanh nghiệp và Hội nhập",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeld0ZkZZTG02Vk5KVldKWjJrSG1TZHNreDg1bHhzOTN1UnpSTFQxLVRQc2FSLUx4dWV5V1pXWV9qdnRhVU4zVGpqajhEVzVrYm9HQ0c0dW1CMFRBcm0tQy11NnJwd3FIUkFERTRzV1FwcUlTSXNHM3dtUG9WQ09aQi1VZ2UyVFRLOGZ2dUtyZ0pubEgzNzhlRHdjc1p1cG1Nc21jb0FZdXZ6bXJ5bUxCU2UzVnNuZUxZVld6YXF3U2RWS3E0Y1E?oc=5",
    "date": "2026-12-15",
    "source": "Tạp chí Doanh nghiệp và Hội nhập"
+  },
+  {
+   "title": "Giá heo hơi hôm nay 15.12.2026: Bất ngờ khởi sắc - Thanh Niên",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa2NKXzEweHBkNHREbHJzWkFTU3JzQzFMLVh6X3VEX212VUNza2FfcW5HYjl5UF96dG5ocFdnUVAtME5iRUk4TkFxWktUUmY4eXZrUU9mZks1WVk5SlZPdmdwT0lFR2VrQjZTemdnS3dHYVlqWkNsREpoTlItc2Z6OUhpamVBWk9jV2oxMkg1TC1tZw?oc=5",
+   "date": "2026-12-15",
+   "source": "Thanh Niên"
   },
   {
    "title": "Dự báo giá heo hơi ngày 16/12: Thị trường sẽ tiếp tục biến động - VietnamBiz",
@@ -1552,6 +1570,12 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY2VId1FNUjQ4aGpBb2xqdkpvMUlISGg5YU14MlYyNUpEWHYwRmw3TEVvWjhsVGluU21Qd3MtWVBfZHNIWWtJc1R5S2o5b0YwQWNvZGliTlQxN1NiNnNPSWpnU0g4cFNOekM3SmtCTEZsaXRNLWZRaklpOVY3WW9CU1hyalBMSmhnMXZZNzJLWTVEdjQ?oc=5",
    "date": "2026-12-15",
    "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "Giá heo hơi hôm nay 16/12/2026: Bật tăng mạnh tại miền Bắc - Báo Công Thương",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdG5xMERsTnprT1ZVWmhWd3JXOTlSa3dkdm5rVDBLZC1ZSXZ5dDJtMHdYWVJZSHk0b1FEd2phbmdlSDJ2VXg1S0lMdFpTcUhYRWI0WGNyNTBHMzNzcGdQeEFvZEViUnAzelVUMlVEYVdxTFJ5QkdjME52amZKSjd1cktOMjBDaG1vdW9lVTB0X2hKbzRNeVE?oc=5",
+   "date": "2026-12-15",
+   "source": "Báo Công Thương"
   },
   {
    "title": "Giá heo hơi hôm nay 15/12/2026: Miền Bắc tăng nhẹ, miền Trung giảm tại một số địa phương - Gia Đình Mới",
@@ -1590,34 +1614,10 @@
    "source": "Vietnam.vn"
   },
   {
-   "title": "Ngày 15/12: Giá heo hơi ngắt đà giảm và chuyển trạng thái mới - Thời báo Tài chính Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkNPQUdhRTlvMHVvMXY5LUhkZlhDYU4zeDRCaHE1Q09SM1cyeDBtSjJ3eWFfMkpiNEZNTWg1ZXV4X0ZqLUp6cGt6MWFRYjdzYjVQb0Uwc2xTRGJYYnpHc0lrSkJzaFI5Z1J2RmM5RjBLcENmcE9PaUlReU9QcTdSVlNlaEtZb1ppSGxkenIyLUJ6eFQ0aExsVlZhU1hIU1ZveUpUWldJWEU4UQ?oc=5",
-   "date": "2026-12-14",
-   "source": "Thời báo Tài chính Việt Nam"
-  },
-  {
-   "title": "Giá heo hơi hôm nay 14.12.2026: Tạm ngưng đà giảm - Thanh Niên",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFd3MXpPa1Y1RlVBLUYzeTFjZlBQd2xvR2R4UEk0RmplY2RvdjdvLWx4dmRXMFhGUk9ucUUyUWpHZ0lKTkQ1VjZ5WGlxQXdQSHIxREFDbjd3blZHaDFMQzZUb3poQnJwSnd4UUE3ZGlWbWJ6aDA2Q3AzaGs5MVpMc1g3ZnN4R1c0YzhkRklibkpNbktW?oc=5",
-   "date": "2026-12-14",
-   "source": "Thanh Niên"
-  },
-  {
-   "title": "Giá heo hơi hôm nay 14.12: Chững giá, cao nhất là 54.000 đồng/kg - Laodong.vn",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQkFxcHpMcy10eTF1WWdXWXhJZWxVRnZuaW1KNWpPZlZxTW40ZHhhNGs3cHpzTHVRRGJUUTliN3NkNHlXdk9GNk9CYlJrTmxudVFudDZPUjFNaHN0LWM3OWdPT2dlY1lsVlRkVFRZWUlBYVkzVko0dFNxX1hIdzRaMXM2UnJ0czRSYk52TjByM2o3eTFTTGI2YUhnNjQzZjRYSFlB?oc=5",
-   "date": "2026-12-14",
-   "source": "Laodong.vn"
-  },
-  {
-   "title": "Giá heo hơi hôm nay 14/12 /2026: Giá heo hơi cả nước giảm sâu trong tuần qua - Tạp chí Doanh nghiệp và Hội nhập",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV1FOcnNNUDBGeU0xYzdZUU1MdktiWklzRFdSYVhCVjM1VnV4N0d3bllmc083djNKelB0bzZPTndBdEhCQnNaWVAtS1oxbDY1U2RBQXozM0ZwMzYwckplb08wRTZScHdpSW5KR0pfdDhMeVNuOVQ5U3hlaWNvbTBYa2haY0hFY3pfS3V5S3IyZ2ROYk1PR0xVclA5NU9WOEtyTHl4UkxWMWVwTkdnclhYdVB0ZzNjZw?oc=5",
-   "date": "2026-12-14",
-   "source": "Tạp chí Doanh nghiệp và Hội nhập"
-  },
-  {
-   "title": "Dự báo giá heo hơi ngày 15/12: Đà giảm sẽ quay trở lại - VietnamBiz",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnUxZldkMERoZXd1SFZXaGFST2c2LUNLS291OFUtcVRaNVdYcGxGd29RUmRLMk9KeElSTm92QVF1OEhDOS1wNzFIS3JxVm45S1A4Wl81RF9kY1pPOGotYUpvaEQ3UUd5ZW1qNWtXVmE1QTNuVDdrUEIyZWhEdWFDLVVFdVNHOFJyUHFzTy1Gdm1yYlhlbHlzTGRoTQ?oc=5",
-   "date": "2026-12-14",
-   "source": "VietnamBiz"
+   "title": "Giá heo hơi hôm nay 15.12.2026: Chững giá chưa xác nhận phục hồi - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ2J0dTVFa05EdDVEQ18yZGVvRzhnbnhrZDV2MDFRVlhZWWxXN1B6ejJCM0JqUHZldlRnUlV3X1gwLWdkb2RNYW5BQU9tS01nN3NhVi1OOFBTNkFTUkxubU02eUtZOEkwUHFKRFZZdGdYakszeHdWdGhBNEt4cXBNUjNJa0MzR2xxVWRFVmZ2VQ?oc=5",
+   "date": "2026-12-15",
+   "source": "Vietnam.vn"
   }
  ],
  "mentions": [
@@ -1684,6 +1684,20 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-16T14:49:52.977Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "  GreenFeed 2026-12-10: 34 tỉnh/thành",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-16T10:17:17.698Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
@@ -2097,20 +2111,6 @@
     "Lỗi tải https://baolaocai.vn/gia-lon-hoi-hom-nay-1710-mien-bac-cao-nhat-53000-dongkg-post912142.html: fetch failed",
     "Lỗi tải https://baolaocai.vn/gia-lon-hoi-hom-nay-1710-mien-bac-cao-nhat-53000-dongkg-post912142.html: fetch failed",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 1 · lỗi tải: 1"
-   ]
-  },
-  {
-   "at": "2026-12-03T12:49:55.044Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
-    "  GreenFeed 2026-11-26: 34 tỉnh/thành",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
    ]
   }
  ]
