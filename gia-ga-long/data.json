@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-16T19:55:57.006Z",
-  "lastScan": "2026-12-16T19:56:30.751Z",
+  "updated": "2026-12-17T01:25:39.928Z",
+  "lastScan": "2026-12-17T01:25:39.928Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1491,8 +1491,8 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Công nghệ và đổi mới sáng tạo trong chiến lược phát triển bền vững của C.P. Việt Nam - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdG1XclNCZHNGOHcxUThMSTA3Rkx3dklKN2MtUHBOaVZMZ2pncGlvT0NqODlSRzJjMzJibVNpYmUzMWllc0EyRFBMS3o1SzBsYTRTRnNoZTZJbVlrWXI4RS1GLW01dWpmUjNocXFYbHlVcl9RRFk2aEpDTVpZWldXR0plbjRkbjJ2b1J5bXc0TVl4Ym9QRFdETF90UUtmTjg3eWNlZ0JmemM3bzg?oc=5",
+   "title": "Giá heo hơi ngày 15/12: Miền Bắc tăng nhẹ, miền Trung tiếp tục giảm - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY2VId1FNUjQ4aGpBb2xqdkpvMUlISGg5YU14MlYyNUpEWHYwRmw3TEVvWjhsVGluU21Qd3MtWVBfZHNIWWtJc1R5S2o5b0YwQWNvZGliTlQxN1NiNnNPSWpnU0g4cFNOekM3SmtCTEZsaXRNLWZRaklpOVY3WW9CU1hyalBMSmhnMXZZNzJLWTVEdjQ?oc=5",
    "date": "2026-12-15",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1587,6 +1587,19 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-17T01:25:39.928Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-16T19:56:30.751Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -1976,19 +1989,6 @@
     "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
     "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-04T04:09:56.226Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 5 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
    ]
   }
  ]
