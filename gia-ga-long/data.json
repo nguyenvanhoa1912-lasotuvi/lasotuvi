@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-19T02:17:35.627Z",
-  "lastScan": "2026-12-19T02:17:35.627Z",
+  "updated": "2026-12-20T01:58:58.780Z",
+  "lastScan": "2026-12-20T01:58:58.780Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1479,16 +1479,28 @@
  ],
  "news": [
   {
+   "title": "Giá cả đầu ngày: Trứng gà, nấm rơm giá mềm, hoa Tết bắt đầu vào vụ - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSGtEcVg1UHJnRXdXS0d6LXNoRFl3STk4eF9HalBRcTBDYW1WYXRUSzhpdkV3c3JVdDAtUFM0bUFKek5KYzZWbWluTU9NdlFEZk45WV9RaFB0ZjVmUXJVZ1RDaXRDM0hrRzlpNnNmUVdTUWs3MFBDS2tQcHVrdWV0ZGE4QnZGZDlDeVZLa2haOA?oc=5",
+   "date": "2026-12-19",
+   "source": "Vietnam.vn"
+  },
+  {
+   "title": "Giá cả đầu ngày: Trứng gà, nấm rơm giá mềm, hoa Tết bắt đầu vào vụ - SkyDoor News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYUdpc09Kd0RLVExmRERFNkRSYV9qNTB4T1FCSzNxa2dkUGhhRWx4VExTdXprZmxrNjlveDRMd3NEQ0dESTRTaWE0Nmw4cUVYMmo5cHVhbXBUTkVvQWNRempPN2Y0cEJqXzcxdkdweW1NUEhCdUFWdGhlRFREdFNnRnFITWZMNUMxZDRrSG40SzN3N0FxX2xYeDZPc1ZOUlNRMDlwUi1SQ1g1dw?oc=5",
+   "date": "2026-12-19",
+   "source": "SkyDoor News"
+  },
+  {
+   "title": "Sabahın erken saatlerindeki fiyatlar: Yumurta ve saman mantarı uygun fiyatlı, Tet çiçekleri ise mevsimine girmeye başlıyor. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ0hWTHotYkE5WlpOZDVsR3BqNWJBWGEtR2lsMzNvaXFfY1ppZEo2QVprUnhIcjE0cFF6M3dyU182bmg0c3paaDRSa3I3X3JtSzVvaVc3cVlkRXZ0aEZyVmdUSmZoQ1RKNHRyRG5SU1ZuOTNpUzlHckZEV3Y0TkU0YUVsUVBBMzRSdHp3Y1BVZnBPRkE?oc=5",
+   "date": "2026-12-19",
+   "source": "Vietnam.vn"
+  },
+  {
    "title": "Giá trứng gà giảm mạnh tại TP. Hồ Chí Minh - VTVgo",
    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LLTFQRDRPTVA5eEF3T0lQU05yNDNNaG1LMzZmMzVTSlFtZzFZc3Jsbk9BcGZmVXEtbzlEdU1pSk8?oc=5",
    "date": "2026-12-18",
    "source": "VTVgo"
-  },
-  {
-   "title": "Giá heo hơi ngày 18/12: Miền Bắc tăng lên 53.000 đồng/kg, ba miền phân hóa - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYk5WMG1OaUlOODRycFVVQmltbUI2SENrWXJmUXB0N3cwYjFJeURNallvRkYxbWRldjlLN2FaWkNTM2FldDhkSGs3QzBzOUpTSVp1TzJGNFZoTGtGektxaWFsaUpMMmNObmM0RE9TTy1CUkNPdXNaQkFOcUUtdndTSUlSRTNvcXNJMWlZTEtDMmJxNFpCUXBPVlZHMmw?oc=5",
-   "date": "2026-12-18",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
    "title": "Đồng Tháp: Giá gà thịt tăng trở lại sau thời gian dài tụt giảm - Báo Tin tức và Dân tộc - TTXVN",
@@ -1535,6 +1547,12 @@
   {
    "title": "Hanvet: Vắc xin Bại huyết R.A - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQVkY4eUp3YVFaUG1TTU1sbklFNklXMGhLTXdYa1BWQXZxcWtTUVhpZWw0WHNTRWVaT3RWU1l5Rm1tZDVSWFRfaDl3Q0RQS2ZFdW81LVpOSWxLRmdrVU45UGZB?oc=5",
+   "date": "2026-12-14",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "Hà Nội đề xuất hỗ trợ di dời cơ sở chăn nuôi khỏi khu vực không được phép - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcWdETHowMlZTMlk0OHZBQVQ0N1JzVEV3czFIVDZ3cTRUVlNvWnVzd2tERkt1Ym5SWWVPLTRoWm5pclhTYkVta2RmRDMzQVEwdVl4cmQyT2thOWg2eENEajhYU3JfbVlicXpQWVFQa2RjUzZib1owa3A5M1M0c3RjUWpvb0lDRmw0RHZPdXhDbmxVWkdPcE1WQ2RUQXhXUnZtUWpiRVVIT3ZvQVZMQ0ZiOHd3?oc=5",
    "date": "2026-12-14",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1609,6 +1627,19 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-20T01:58:58.780Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 14 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 14 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-19T02:17:35.627Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 11 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
@@ -1998,19 +2029,6 @@
     "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
     "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-08T08:17:41.644Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 2 ngày · tin: 22 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 2,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
-    "Bảng giá mới: không · GreenFeed mới: 2 ngày · tin: 22 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
    ]
   }
  ]
