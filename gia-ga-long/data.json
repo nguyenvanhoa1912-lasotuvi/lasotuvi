@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-22T03:58:44.880Z",
-  "lastScan": "2026-12-22T03:58:44.880Z",
+  "updated": "2026-12-22T06:45:48.866Z",
+  "lastScan": "2026-12-22T06:45:48.866Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1549,12 +1549,6 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQakVZUjNja2ljSmxCRUJVUDFDNmJYMG1pRGsxN08wYjh1N3BUMnJxaWZGWV85LUlGY2xmbW9mSFdUd0Jxb1RnRGlfLU1LZXg0a041UFdtVUxpUmw0aWJJUmtrNDRtMF9rNlJPekJhT3d3M2JYVURtdVliWFhYR3lIYWp3d1FfeGM3NlRuMWpMcnVDVU5qSDlBWnpBdEJteUZFSTlBc0hqT1ZpaUZScFpJam9nZHRVU1lFQ1VDS3hQXzY4ZUhB?oc=5",
    "date": "2026-12-16",
    "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "Công nghệ và đổi mới sáng tạo trong chiến lược phát triển bền vững của C.P. Việt Nam - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdG1XclNCZHNGOHcxUThMSTA3Rkx3dklKN2MtUHBOaVZMZ2pncGlvT0NqODlSRzJjMzJibVNpYmUzMWllc0EyRFBMS3o1SzBsYTRTRnNoZTZJbVlrWXI4RS1GLW01dWpmUjNocXFYbHlVcl9RRFk2aEpDTVpZWldXR0plbjRkbjJ2b1J5bXc0TVl4Ym9QRFdETF90UUtmTjg3eWNlZ0JmemM3bzg?oc=5",
-   "date": "2026-12-15",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
   }
  ],
  "mentions": [
@@ -1610,17 +1604,27 @@
      "text": "So với cùng kỳ năm ngoái, giá gà thịt giảm từ 8-10 nghìn đồng/kg.",
      "kind": "khac",
      "region": null
-    },
-    {
-     "text": "Hương Hạnh Nguồn: Báo Thanh Hóa Bài viết liên quan Giá heo hơi hôm nay 21/12/2026: Tiếp đà giảm, hai địa phương xuất hiện mức dưới 50.000 đồng/kg Đồng Tháp: Giá gà thịt tăng trở lại sau thời gian dài tụt giảm Giá heo hơi hôm nay 18/12/2026: Tiếp đà tăng, toàn miền Bắc giao dịch trên 50.000 đồng/kg Trả lời Hủy Email của bạn sẽ không được hiển thị công khai.",
-     "kind": "khac",
-     "region": "Bac"
     }
    ],
    "name": "Người Chăn Nuôi – Giá gà thịt giảm sâu (Thanh Hóa)"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-22T06:45:48.866Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 12 · câu trích nguồn bổ sung: 8 · lỗi tải: 1",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 1,
+   "detail": [
+    "Lỗi đọc channuoivietnam.com: fetch failed",
+    "Tạp chí Chăn nuôi: thấy 2 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
+    "  Không đọc được GreenFeed 2026-12-14",
+    "  Không đọc được GreenFeed 2026-12-17",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 12 · câu trích nguồn bổ sung: 8 · lỗi tải: 1"
+   ]
+  },
   {
    "at": "2026-12-22T03:58:44.880Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
@@ -2008,23 +2012,6 @@
     "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
     "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 21 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-08T23:35:58.388Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 0 · câu trích nguồn bổ sung: 7 · lỗi tải: 2",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 2,
-   "detail": [
-    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
-    "HTTP 503 https://news.google.com/rss/search?q=%22gi%C3%A1+g%C3%A0%22+when:7d&hl=vi&gl=VN&ceid=VN:vi",
-    "HTTP 503 https://news.google.com/rss/search?q=%22gi%C3%A1+g%C3%A0%22+when:7d&hl=vi&gl=VN&ceid=VN:vi",
-    "HTTP 503 https://news.google.com/rss/search?q=%22g%C3%A0+l%C3%B4ng+tr%E1%BA%AFng%22+OR+%22g%C3%A0+c%C3%B4ng+nghi%E1%BB%87p%22+when:14d&hl=vi&gl=VN&ceid=VN:vi",
-    "HTTP 503 https://news.google.com/rss/search?q=%22g%C3%A0+l%C3%B4ng+tr%E1%BA%AFng%22+OR+%22g%C3%A0+c%C3%B4ng+nghi%E1%BB%87p%22+when:14d&hl=vi&gl=VN&ceid=VN:vi",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 0 · câu trích nguồn bổ sung: 7 · lỗi tải: 2"
    ]
   }
  ]
