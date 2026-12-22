@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-22T15:54:13.871Z",
-  "lastScan": "2026-12-22T15:54:13.871Z",
+  "updated": "2026-12-22T17:34:45.342Z",
+  "lastScan": "2026-12-22T17:34:45.342Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1479,16 +1479,16 @@
  ],
  "news": [
   {
+   "title": "Qua một năm nhiều biến động, người nuôi gà Mía số 1 Dabaco vẫn có lãi - VOV.VN",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQmc3eHJQVXlKbEZHVzk5WWJpUlVHMjZBTFJUaHB1ZnJBMURYRXlYdGU1Uzd4RTlHcmNYYmJZU3RRQmZPbVNqWlVPRFFZWVpVMjZUOU8zRUJfVVYzVWZYQU9NMDdEZHAtQ3J3dlpqNWh4WXFmemdWcmR3S2g5XzBBeUdMZk40QTJoTnhIUmg1QWliRjN6d1N1OWVWSHJvR0xHMURKR0xGRktYYTVVQUZDbUxiZ0tqemR5MGlNREhoRHoxdjhzeno5cw?oc=5",
+   "date": "2026-12-21",
+   "source": "VOV.VN"
+  },
+  {
    "title": "Cuộc đua đón Tết của ngành chăn nuôi: Gà Mía số 1 Dabaco - sản phẩm trọng tâm mùa Tết - Người Quan Sát",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd20xREs5bHNLc1JXVm9aVnRNenlBSHJ6MVdFVTJNME90YlpOYnc3TmJIbEtaWnAxUUVhOG5NTlJLRFBmUTdYalZYcDV2X0RMWTVpeHBKZDhITXZKQldlc1hwZXJud3UwYW5UaGpNSFp5SmpDeTVBMUpsdGc0eVdMbXlNbjJaa1BaY0ZnOFhYd0RSYVp1aUNnamhhYlJWZ1Q4ODR4YjFPSkh5WFVpR3Q1aGpPbjNJdGE0QVE?oc=5",
    "date": "2026-12-21",
    "source": "Người Quan Sát"
-  },
-  {
-   "title": "Qua một năm nhiều biến động, người nuôi gà Mía số 1 Dabaco vẫn có lãi - VOV.VN",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQmc3eHJQVXlKbEZHVzk5WWJpUlVHMjZBTFJUaHB1ZnJBMURYRXlYdGU1Uzd4RTlHcmNYYmJZU3RRQmZPbVNqWlVPRFFZWVpVMjZUOU8zRUJfVVYzVWZYQU9NMDdEZHAtQ3J3dlpqNWh4WXFmemdWcmR3S2g5XzBBeUdMZk40QTJoTnhIUmg1QWliRjN6d1N1OWVWSHJvR0xHMURKR0xGRktYYTVVQUZDbUxiZ0tqemR5MGlNREhoRHoxdjhzeno5c9IBzgFBVV95cUxNeWZ0TXU1Mm9MUmktRmVjZHlaem90R3dmclliVXZBTFJ0Vi1Xbl93bmZRUVV4b1hzZVM4MWJ6Qi1VOV82WjZRTVF0Wkx3cHFkeWFVNThNZXg1Z2pGa2F0QnJyQTFJRnVSU281aExaQUlRdXplaFB0QXY5YWhnWm9hZENXMTRuWlpNZlZjaW4wN3h1Wk1BV2NxdENJYTl1Rkgyb0hnTW01TDlnd3B3VEhiSi1SeG9nSkkzWGw1Y1dyZFUzUlVzTk1Zbm15OTNjQQ?oc=5",
-   "date": "2026-12-21",
-   "source": "VOV.VN"
   },
   {
    "title": "Giá trứng gà giảm mạnh tại TP. Hồ Chí Minh - VTVgo",
@@ -1611,6 +1611,21 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-22T17:34:45.342Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 1",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 1,
+   "detail": [
+    "Lỗi đọc channuoivietnam.com: fetch failed",
+    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
+    "  Không đọc được GreenFeed 2026-12-14",
+    "  Không đọc được GreenFeed 2026-12-17",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 1"
+   ]
+  },
   {
    "at": "2026-12-22T15:54:13.871Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 1",
@@ -2002,19 +2017,6 @@
     "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
     "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 23 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-09T07:43:45.043Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 47 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 20 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
    ]
   }
  ]
