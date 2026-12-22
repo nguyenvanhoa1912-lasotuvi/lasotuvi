@@ -2,7 +2,7 @@
  "meta": {
   "version": 1,
   "updated": "2026-12-22T17:39:27.641Z",
-  "lastScan": "2026-12-22T17:39:27.641Z",
+  "lastScan": "2026-12-22T20:30:33.614Z",
   "note": "Chuỗi chính: heo thịt hơi tại trại – bảng giá sản phẩm chăn nuôi cả nước (channuoivietnam.com / Tạp chí Chăn nuôi VN), giá ngày. gf: GreenFeed – cột HEO HƠI bình quân vùng (Nam = Đông Nam Bộ, thêm Tây Nam Bộ) và cột HEO GREENFEED. Số đ/kg.",
   "origin": {
    "2026-10-13": "cnvn",
@@ -1678,6 +1678,23 @@
  ],
  "log": [
   {
+   "at": "2026-12-22T20:30:33.614Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 8 · lỗi tải: 2",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 2,
+   "detail": [
+    "Lỗi đọc channuoivietnam.com: fetch failed",
+    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
+    "  Không đọc được GreenFeed 2026-12-14",
+    "  Không đọc được GreenFeed 2026-12-17",
+    "Lỗi tải https://baothanhhoa.vn/gia-bo-phuc-hoi-mo-ra-ky-vong-nbsp-cho-nguoi-chan-nuoi-295664.htm: fetch failed",
+    "Lỗi tải https://baothanhhoa.vn/gia-bo-phuc-hoi-mo-ra-ky-vong-nbsp-cho-nguoi-chan-nuoi-295664.htm: fetch failed",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 8 · lỗi tải: 2"
+   ]
+  },
+  {
    "at": "2026-12-22T17:39:27.641Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 8 · lỗi tải: 2",
    "newTables": [],
@@ -2101,23 +2118,6 @@
     "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
     "  GreenFeed 2026-12-03: 34 tỉnh/thành",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-09T11:57:16.274Z",
-   "summary": "Bảng giá mới: 2026-12-08 · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
-   "newTables": [
-    "2026-12-08"
-   ],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 48 file Excel từ 2026-01-01, cần đọc 1",
-    "  + 2026-12-08: heo hơi 50900/51900/53800",
-    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
-    "  GreenFeed 2026-12-03: 34 tỉnh/thành",
-    "Bảng giá mới: 2026-12-08 · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
    ]
   }
  ]
