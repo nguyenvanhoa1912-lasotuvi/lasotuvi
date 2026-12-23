@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T11:30:16.446Z",
-  "lastScan": "2026-12-23T11:30:16.446Z",
+  "updated": "2026-12-23T17:21:53.404Z",
+  "lastScan": "2026-12-23T17:21:53.404Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1497,9 +1497,9 @@
    "source": "VTVgo"
   },
   {
-   "title": "Từ 01/01/2027 Bắc Ninh áp dụng quy định khu vực không được phép chăn nuôi - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcks2VTlMLWpTejdCcFBNelg0SXdpZC1QcmlnRzFQWGo4LThidnZTWlZqemtwVkRVd1ZwSFQ0TTZiYjFrWDJLenNUV3lNcEc5bF9YQmNHZXVBRnpmUTJ2LURvaGQxZGU4NEpEWDkxcWszLW8tNG5HLU4wb1lHOUFjV0dBZXo2WThSS3ZLbHJVcEI3ZF8xOGZMOVpzbUU2UQ?oc=5",
-   "date": "2026-12-21",
+   "title": "Giá heo hơi ngày 23/12: Đà giảm lan rộng, nhiều địa phương chỉ còn 49.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcTJMSmdNdG9aT2F2ZEJpQ0VqckRmaExCSG1GWW1YS3hpV0FhNkdobzlTSmg1cW10MnNKaE1xSWxOSlVySnpCTGYzWjdjRm43QjduRnlXUmN4Y1RsRnFnUWxrVWpYbU0tRXk3VFc1YThqMzZzV3VELUc4RkVuTzJOeXF6dXROa19RZXc4Y1c4RDBPc1VYNWdPU1BIQW1ud1VpbWE1VUNn?oc=5",
+   "date": "2026-12-23",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
@@ -1521,6 +1521,12 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
+   "title": "Giá heo hơi ngày 19/12: Nhiều địa phương giảm 1.000–2.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdVFmT0VEU3ctWWlYRE8zcktzV3VHNHJnVGdVYVpUQUhqM2hRaHp3VzVFcEdpbDVVYXFqQk9iZENIM0lHQktOTDk3U3VCNE9zTXlvYkpvTTZobzhveTBnbzJIY3hvQVlQWXMwRzFYZkJScEdBODEzSVhjZjVDTVllTnM2YkswUXQ4V1pUNkt2TjEtdw?oc=5",
+   "date": "2026-12-19",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
    "title": "Giá cả đầu ngày: Trứng gà, nấm rơm giá mềm, hoa Tết bắt đầu vào vụ - Vietnam.vn",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSGtEcVg1UHJnRXdXS0d6LXNoRFl3STk4eF9HalBRcTBDYW1WYXRUSzhpdkV3c3JVdDAtUFM0bUFKek5KYzZWbWluTU9NdlFEZk45WV9RaFB0ZjVmUXJVZ1RDaXRDM0hrRzlpNnNmUVdTUWs3MFBDS2tQcHVrdWV0ZGE4QnZGZDlDeVZLa2haOA?oc=5",
    "date": "2026-12-19",
@@ -1533,10 +1539,28 @@
    "source": "SkyDoor News"
   },
   {
+   "title": "Giá heo hơi ngày 18/12: Miền Bắc tăng lên 53.000 đồng/kg, ba miền phân hóa - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYk5WMG1OaUlOODRycFVVQmltbUI2SENrWXJmUXB0N3cwYjFJeURNallvRkYxbWRldjlLN2FaWkNTM2FldDhkSGs3QzBzOUpTSVp1TzJGNFZoTGtGektxaWFsaUpMMmNObmM0RE9TTy1CUkNPdXNaQkFOcUUtdndTSUlSRTNvcXNJMWlZTEtDMmJxNFpCUXBPVlZHMmw?oc=5",
+   "date": "2026-12-18",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
    "title": "Đồng Tháp: Giá gà thịt tăng trở lại sau thời gian dài tụt giảm - Báo Tin tức và Dân tộc - TTXVN",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLW0tWXVHWHQ5WWhUbnR3QnZRV05CREU0TnVWb3dKUVNmd1IxcmZGOGE0M0hIazQyNDQtQWJ2ejI5UzMwSTd2aklRZ0NNYllxazJsbmtVeGE1cTNOUng4RUVrSm5feXcxR0F2aU5ER3VpdGViLVM3R2RuWG5pTS1vU3lKUm1ZdWFfengzZnlMbUd3dXhIa3NFRHZ5VHdXRkVo?oc=5",
    "date": "2026-12-17",
    "source": "Báo Tin tức và Dân tộc - TTXVN"
+  },
+  {
+   "title": "Giá heo hơi ngày 17/12: Miền Bắc tăng mạnh, nhiều địa phương vượt mốc 50.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUNnTWVIbUd1UE5EeXhZTUdtZUdkSjRTd2FzTmFLa1lnWklSZE1EWFczZEtPT2VTUEV5TkxKakFPX1JQUEJLZkRORUh3U2pkQ0JqU2hkN05FeGtORmhRZFRxRmlKQlhoaU9lT2NmYWt5UEVyWVRZekluZHpHRjFLTGFOS0s5TVZzd0VVNjRKdFllZ3RoYjlRbnNsbXloX1FJaWVrNXBSYi1OQQ?oc=5",
+   "date": "2026-12-17",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "Tập đoàn Mavin năm thứ hai liên tiếp được vinh danh tại Vietnam ESG Awards - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLXQ3dExaTDFwbDNaSnNpZXRmVGZ1RlR6aENRbU1CdWpCd1BtekNGOVl2WXI2OGlOdWZKT3kxRVh3azF6Q3F6QkpuWUYtZjNxTnQyME8tLU5odnctOHdDQWtOc3RUck9TMkhfdGV4S0swRXFPOUZGRjE1b05tWW00dnhWWDl3RHctbWh1eGtFQzFEdXh4YlIwMlVRaVVWQk0?oc=5",
+   "date": "2026-12-17",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
    "title": "Ứng dụng di truyền học trong sản xuất heo giống”: Tài liệu chuyên sâu cho ngành chăn nuôi - Tạp chí Chăn nuôi Việt Nam",
@@ -1605,6 +1629,21 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-23T17:21:53.404Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 16 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 2 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
+    "  Không đọc được GreenFeed 2026-12-14",
+    "  Không đọc được GreenFeed 2026-12-17",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 16 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-23T11:30:16.446Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 12 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -1998,19 +2037,6 @@
   },
   {
    "at": "2026-12-12T12:21:25.326Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 48 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-11T12:06:57.302Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
    "newTables": [],
    "gfNew": 0,
