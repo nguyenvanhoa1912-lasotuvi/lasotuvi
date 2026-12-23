@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-23T17:31:45.508Z",
-  "lastScan": "2026-12-23T17:31:45.508Z",
+  "updated": "2026-12-23T19:17:07.688Z",
+  "lastScan": "2026-12-23T19:17:07.688Z",
   "note": "Chuỗi chính: heo thịt hơi tại trại – bảng giá sản phẩm chăn nuôi cả nước (channuoivietnam.com / Tạp chí Chăn nuôi VN), giá ngày. gf: GreenFeed – cột HEO HƠI bình quân vùng (Nam = Đông Nam Bộ, thêm Tây Nam Bộ) và cột HEO GREENFEED. Số đ/kg.",
   "origin": {
    "2026-10-13": "cnvn",
@@ -1542,18 +1542,6 @@
    "source": "Vietnam.vn"
   },
   {
-   "title": "Giá heo hơi hôm nay 23.12.2026: Bảng giá 34 tỉnh, thành sau nhịp giảm mới - tin.skydoor.net",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHpNdXVXTlVkX1M5cUNxUDV5Slhqa0VwRVBVWFhmZ0dmeVRaVUdvYVp3ZmswLWt1OV9FX3kwYXBmdExoVmxiTXB2X1RTbGYyX1lMb3BjOEhjekJjejk0U3VNTDhrZ18xVGdBRWJCTVRRQ0FBTi03WmZ3Uzd2MlM5WGFlcnJpUkZlb3hYcF9QVGtFZFg0cmtnR0VhZWlIaFJ0YjVnYjM2Vzh6dw?oc=5",
-   "date": "2026-12-23",
-   "source": "tin.skydoor.net"
-  },
-  {
-   "title": "Giá heo hơi hôm nay 19/11: Cả nước tăng giá, nhiều nơi chạm 56.000 đồng/kg - tin.skydoor.net",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXFIMU1kLW9JaEhQMEh2dE9xZmRUZ1pEMVdhdlBLeXFFTnFsUXpoUWlVdndrY0xINzlzZ3VmazJGSjBLUk9rWTFDQ1RBYktUMmtmOEM1dWFVRXlNLS0zX0JTTnNrNXhpQVA2dS1KQUVLTG1JMFpFNmUyc21hMWNfVzhpaE1DVkNvWXR5Ri1aSXExTzZHV21ob1l2U2dkVTFvUUx5cWh3?oc=5",
-   "date": "2026-12-23",
-   "source": "tin.skydoor.net"
-  },
-  {
    "title": "Giá heo hơi hôm nay 22.12: Tiếp tục giảm, thấp nhất xuống 49.000 đồng/kg - Laodong.vn",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmNjWExIaVFSOVEydU5LSmk0aExHd1FNcVdCX2ZqM3lSN3lWLXRDY2ltRjZLWmg5QVFvMEhYdE45SjI3X1Bjc2xoczZleU1tWDZJTGVzbVNZX1IzTzUxb040ZjQxOVZvU3Y4dU5vR3h1N2Q4MW1aLXVJbGZvdW1PdmJSZE1RRHFLck1vamx5MTZGTFJyOUJNQzZnT2lIYTliT1R0MGZFekhzX1B2Q0E?oc=5",
    "date": "2026-12-22",
@@ -1618,14 +1606,68 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVJCMVJOZ2RXN1RxUmc5VGhoT184TmRVTlI1QTktZ1RxcUVCVzZfaFR5RVNBQlh3X1JiRXdtTFh0bng4Mkw4Nzk2OEVIX1hlQ0tTYVBrb3pYSlV3QXUzQ29jQkRGMFIzNUE5dU8tcExUbERHUG10UWRWRFJFOTB4Rk1TY243QlEz?oc=5",
    "date": "2026-12-22",
    "source": "Báo Công Thương"
+  },
+  {
+   "title": "Giá heo hơi tiếp đà giảm, nhiều nơi về 49.000 đồng/kg - Tạp chí Nông Thôn Việt",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdU5SaTNWZGJHWjhlOHJWQmdDTnVLdkpBSWZtdzI4TUJ2dG04OE5xc255Y1lwYjlSRGplYnpid1JHX1dVZUNUeU5FNjFLS1p4NDV0TDNJUHZLVXU4djlHOVVVNEN5VDFOUnFtYndDNEM4a2d5aTlmV2hTeWhacG16ZVYzVGxMak5NVlhzNlVrQ3g?oc=5",
+   "date": "2026-12-22",
+   "source": "Tạp chí Nông Thôn Việt"
+  },
+  {
+   "title": "Giá heo hơi hôm nay 22/12: Cả nước 49.000–53.000 đồng/kg - Tạp chí Doanh nghiệp & Kinh tế xanh",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGRKLVJkRVFXTm1qUUs2N0UxdDFXc21sTE80SU5xOE9Vb2RTZ1NWaElmM21UYllwczVqbUowcWZPd1l2Q3l0S3dpRklhM2o4ejhJdTZKRHpiUWQ2WXdHT3p2NGlpd0RzcHZscU9Tb2w3aEFjRkp2UVNtUzVsLXFnaE1OZWxUcEJmaDY3aENWNlN6OWdXVDlTMS1aX3VaRkV2NWxr?oc=5",
+   "date": "2026-12-22",
+   "source": "Tạp chí Doanh nghiệp & Kinh tế xanh"
   }
  ],
  "mentions": [
   {
    "url": "https://baolaocai.vn/gia-lon-hoi-hom-nay-1710-mien-bac-cao-nhat-53000-dongkg-post912142.html",
-   "name": "Báo Lào Cai – Giá lợn hơi hôm nay 17/10",
-   "error": true,
-   "mentions": []
+   "title": "Giá heo hơi hôm nay 17/10: Miền Bắc cao nhất 53.000 đồng/kg",
+   "date": "2026-10-17",
+   "mentions": [
+    {
+     "text": "Kinh tế Thị trường Giá lợn hơi hôm nay 17/10: Miền Bắc cao nhất 53.000 đồng/kg HÙNG NGUYỄN 17/10/2026 05:29 Chia sẻ qua Facebook Chia sẻ qua Twitter In bài viết Chia sẻ qua Email Theo dõi Báo Lào Cai trên Giá lợn hơi hôm nay 17/10/2026 trên cả nước dao động từ 50.000 - 53.000 đồng/kg.",
+     "kind": "heo",
+     "region": "Bac"
+    },
+    {
+     "text": "0:00 / 0:00 0:00 Mặt bằng giá lợn hơi ngày 17/10 tập trung chủ yếu trong khoảng 51.000 - 52.000 đồng/kg.",
+     "kind": "heo",
+     "region": null
+    },
+    {
+     "text": "Giá lợn hơi hôm nay 16/10: Thị trường dao động 50.000 - 54.000 đồng/kg Giá lợn hơi hôm nay 16/10/2026 trên cả nước dao động từ 50.000 - 54.000 đồng/kg.",
+     "kind": "heo",
+     "region": null
+    },
+    {
+     "text": "Giá lợn hơi miền Bắc dao động 51.000 - 53.000 đồng/kg Tại miền Bắc, giá lợn hơi ngày 17/10 được ghi nhận trong khoảng 51.000 - 53.000 đồng/kg.",
+     "kind": "heo",
+     "region": "Bac"
+    },
+    {
+     "text": "Bảng giá lợn hơi miền Trung ngày 17/10/2026: Địa phương Giá (đồng/kg) Thanh Hóa 52.000 Nghệ An 51.000 Hà Tĩnh 51.000 Quảng Trị 52.000 Huế 52.000 Đà Nẵng 51.000 Quảng Ngãi 51.000 Gia Lai 50.000 Đắk Lắk 50.000 Khánh Hòa 50.000 Lâm Đồng 53.000 Giá lợn hơi miền Nam từ 51.000 - 53.000 đồng/kg Tại miền Nam, giá lợn hơi ngày 17/10 dao động trong khoảng 51.000 - 53.000 đồng/kg.",
+     "kind": "heo",
+     "region": "Trung"
+    },
+    {
+     "text": "Bảng giá lợn hơi miền Nam ngày 17/10/2026: Địa phương Giá (đồng/kg) Đồng Nai 53.000 Tây Ninh 53.000 Đồng Tháp 51.000 An Giang 51.000 Cà Mau 53.000 TP HCM 53.000 Vĩnh Long 51.000 Cần Thơ 51.000 Nhìn chung, giá lợn hơi ngày 17/10/2026 trên cả nước nằm trong khoảng 50.000 - 53.000 đồng/kg.",
+     "kind": "heo",
+     "region": "Nam"
+    },
+    {
+     "text": "Giá lợn hơi hôm nay 22/12/2026: Miền Bắc và miền Trung đồng loạt giảm Thị trường 22/12/2026 05:45 Giá lợn hơi hôm nay 22/12/2026 giảm 1.000 đồng/kg tại nhiều địa phương ở miền Bắc và miền Trung, đưa giá thu mua trên cả nước về khoảng 49.000 - 53.000 đồng/kg.",
+     "kind": "heo",
+     "region": "Bac"
+    },
+    {
+     "text": "Giá lợn hơi hôm nay 21/12/2026: Miền Bắc và miền Nam cùng đạt 53.000 đồng/kg Thị trường 21/12/2026 04:40 Giá lợn hơi hôm nay 21/12/2026 dao động từ 50.000–53.000 đồng/kg.",
+     "kind": "heo",
+     "region": "Bac"
+    }
+   ],
+   "name": "Báo Lào Cai – Giá lợn hơi hôm nay 17/10"
   },
   {
    "url": "https://baothanhhoa.vn/gia-bo-phuc-hoi-mo-ra-ky-vong-nbsp-cho-nguoi-chan-nuoi-295664.htm",
@@ -1642,6 +1684,21 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-23T19:17:07.688Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 1",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 1,
+   "detail": [
+    "Lỗi đọc channuoivietnam.com: fetch failed",
+    "Tạp chí Chăn nuôi: thấy 2 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
+    "  Không đọc được GreenFeed 2026-12-14",
+    "  Không đọc được GreenFeed 2026-12-17",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 1"
+   ]
+  },
   {
    "at": "2026-12-23T17:31:45.508Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 1 · lỗi tải: 2",
@@ -2072,20 +2129,6 @@
   },
   {
    "at": "2026-12-13T10:14:21.492Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 48 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
-    "  GreenFeed 2026-12-03: 34 tỉnh/thành",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-12T12:27:06.300Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
    "newTables": [],
    "gfNew": 0,
