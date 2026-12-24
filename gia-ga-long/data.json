@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-24T00:23:57.145Z",
-  "lastScan": "2026-12-24T00:23:57.145Z",
+  "updated": "2026-12-24T03:26:19.156Z",
+  "lastScan": "2026-12-24T03:26:19.156Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1497,12 +1497,6 @@
    "source": "VTVgo"
   },
   {
-   "title": "Giá heo hơi ngày 23/12: Đà giảm lan rộng, nhiều địa phương chỉ còn 49.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcTJMSmdNdG9aT2F2ZEJpQ0VqckRmaExCSG1GWW1YS3hpV0FhNkdobzlTSmg1cW10MnNKaE1xSWxOSlVySnpCTGYzWjdjRm43QjduRnlXUmN4Y1RsRnFnUWxrVWpYbU0tRXk3VFc1YThqMzZzV3VELUc4RkVuTzJOeXF6dXROa19RZXc4Y1c4RDBPc1VYNWdPU1BIQW1ud1VpbWE1VUNn?oc=5",
-   "date": "2026-12-23",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
    "title": "Cuộc đua đón Tết của ngành chăn nuôi: Gà Mía số 1 Dabaco - sản phẩm trọng tâm mùa Tết - Người Quan Sát",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd20xREs5bHNLc1JXVm9aVnRNenlBSHJ6MVdFVTJNME90YlpOYnc3TmJIbEtaWnAxUUVhOG5NTlJLRFBmUTdYalZYcDV2X0RMWTVpeHBKZDhITXZKQldlc1hwZXJud3UwYW5UaGpNSFp5SmpDeTVBMUpsdGc0eVdMbXlNbjJaa1BaY0ZnOFhYd0RSYVp1aUNnamhhYlJWZ1Q4ODR4YjFPSkh5WFVpR3Q1aGpPbjNJdGE0QVE?oc=5",
    "date": "2026-12-21",
@@ -1547,12 +1541,6 @@
   {
    "title": "Ứng dụng di truyền học trong sản xuất heo giống”: Tài liệu chuyên sâu cho ngành chăn nuôi - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQVlpRmFsY0NzcWZnZnpsNDA5TWdGdUJncEFIV3hBbTZFRWNnQTNfTWJxeFlOSEJRRENrbmhzYlZmNlhIRnJOaEJWWWdjeTVsSUhxOHdDQ2g4YmJjQ2pBYVg1aWo4T0NEWUFZS2pVTkZUOFdyM2tyYnhsRXlwN2k5akprTnhiNlFnVjR4UnNlWktWNjU0NDd6VmtpQ1doUDVUNHJ4UjRwWFhpczFwSlNsRA?oc=5",
-   "date": "2026-12-17",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "Việt Thạnh: Kết nối hợp tác ba bên, mở rộng cơ hội nghiên cứu quốc tế cho sinh viên ngành thú y Việt Nam - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbUxTZTAybDlRczN5RERvSlk0MTljSmJBZG5pNng1clFMVXRhZi1ZbWZzZGFLekRzTktveGY1c21qRlZjTmhCcDVSTHZaRzJ5SF9CUkJTQ3pBWmxqWDAzMGlfQlR4WFM0MG05ZU9FMjJ5ZWxaaThfQ2tMb09xMlZOcHg0NUgyeEtfYWpnWFROSVpTajd4NWVVMDIzc1BKd1A1cUM1VmZiengwdzdGcDNQUTlDc0VpRzUzM1FNRVVIdVh4YVVx?oc=5",
    "date": "2026-12-17",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   }
@@ -1611,6 +1599,22 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-24T03:26:19.156Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 11 · câu trích nguồn bổ sung: 7 · lỗi tải: 1",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 1,
+   "detail": [
+    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 2 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
+    "  Không đọc được GreenFeed 2026-12-14",
+    "  Không đọc được GreenFeed 2026-12-17",
+    "HTTP 429 https://news.google.com/rss/search?q=%22g%C3%A0+l%C3%B4ng+tr%E1%BA%AFng%22+OR+%22g%C3%A0+c%C3%B4ng+nghi%E1%BB%87p%22+when:14d&hl=vi&gl=VN&ceid=VN:vi",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 11 · câu trích nguồn bổ sung: 7 · lỗi tải: 1"
+   ]
+  },
   {
    "at": "2026-12-24T00:23:57.145Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -2019,19 +2023,6 @@
     "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
     "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
     "Bảng giá mới: 2026-12-15 · GreenFeed mới: 0 ngày · tin: 10 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-14T10:50:58.492Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 2 ngày · tin: 11 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 2,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 48 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 4 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
-    "Bảng giá mới: không · GreenFeed mới: 2 ngày · tin: 11 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
    ]
   }
  ]
