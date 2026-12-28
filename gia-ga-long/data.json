@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-27T02:39:36.192Z",
-  "lastScan": "2026-12-27T02:39:36.192Z",
+  "updated": "2026-12-28T02:55:10.022Z",
+  "lastScan": "2026-12-28T02:55:10.022Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1497,20 +1497,14 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Giá gà thịt phục hồi, người chăn nuôi Đồng Tháp phấn khởi - Trung tâm Nội dung số và Truyền thông",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0JSRFByandudENfcFhGNmZ0RXNiZmhqdkJDbXJ1elFKNkh5b2dIQ1hGZ0RaZGN1dDJYZ05NUVRNVHMxYTlFRDlObmNxTVN0LS1qY1c3Wk9OQWkxVXEzTEVldks0MF9IWUNfVW04aVBfT18zZDhVb2pjTUZ0VE9vakh5ODdPbkpJa1lfVk51VnFrbXY1WDk4SnYtdnE4ZG9tdF9talphRQ?oc=5",
-   "date": "2026-12-23",
-   "source": "Trung tâm Nội dung số và Truyền thông"
-  },
-  {
-   "title": "Giá gà thịt phục hồi, người chăn nuôi Đồng Tháp phấn khởi - Bnews.vn",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQczJNUUphWi14a3ZCeEdjQ0NtdHNxYzdYVExJbHRtTGFvS3c2QUM5dUdIeDQ0Qi0wZUpoeVpQekFpclFLX091bW01OU04YnoxSjFzOVRzei1xbGJkM2dMdDBzaXJfUi1qRF9tR0wxRGdPdnYzeEx6dlpHLWhQMHdzZzZOTmJGUkVKYTYzVTBB?oc=5",
-   "date": "2026-12-23",
-   "source": "Bnews.vn"
-  },
-  {
    "title": "SASSO bổ nhiệm đối tác kinh doanh mới tại Việt Nam từ năm 2027 - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmgzeVo1UUpES1N0QVp3XzAxVmtJQnVadklIdlN4LUJib3ZJUVBEOUtRR181QkpiUHdvZFZkQ3FScE1kNzNqamFDRFdDNEVZTTJDaU5nd3k2Z2xheWdZSXE1ZU40WDRIQzhqc2xIb2hlX3hidHl4dllhWjZWcVdqMVlzWXEtcDN5NzdSVV93UQ?oc=5",
+   "date": "2026-12-23",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "Lai Châu khởi công trang trại chăn nuôi lợn công nghệ cao vốn 92 tỷ đồng - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT3VEVHNBUW9YZVBtS0s3V2dOSVo5dEltV2t3SWVIYUVZa2NYV2d0c1ZPbDUxek1IU0RzRTBzVHJmOEF2VnlRdmZ0SlhrWGoxeldYQ1Jxb0VoUEwzR25lVDE4UkFRV1hUbFNWMzVnNjJxZjBlVURRS2NnMDJsaWJMUUw1N2d6MnprZm9UbDBESjQyNDhXM2FleFRKSHc?oc=5",
    "date": "2026-12-23",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1518,6 +1512,12 @@
    "title": "Phát triển bền vững đàn bò thịt Việt Nam: Nâng cao chất lượng từ công tác giống - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXRBX0JTeHZCSlBIdUtqYTRhQU16Z3VMMGxUSERLTWJoUUoxZ0xna0hFVEh2Q2pyQWRCT29oOHhoVnViM1BTSEVJTzFuQ1BSdm9wZkVPQ2JpVkEzelh6SHpyVGNXZWlzYmtqVVdhRDRwZnduT3g1NFZGUlJ1dVJVQ05CRkJCb3RRUFI1cWtlQ0xIbzlxYTlzS2RkRGlrTTdLOHQzZg?oc=5",
    "date": "2026-12-23",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "Từ 01/01/2027 Bắc Ninh áp dụng quy định khu vực không được phép chăn nuôi - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcks2VTlMLWpTejdCcFBNelg0SXdpZC1QcmlnRzFQWGo4LThidnZTWlZqemtwVkRVd1ZwSFQ0TTZiYjFrWDJLenNUV3lNcEc5bF9YQmNHZXVBRnpmUTJ2LURvaGQxZGU4NEpEWDkxcWszLW8tNG5HLU4wb1lHOUFjV0dBZXo2WThSS3ZLbHJVcEI3ZF8xOGZMOVpzbUU2UQ?oc=5",
+   "date": "2026-12-21",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
@@ -1587,6 +1587,21 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-28T02:55:10.022Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 2 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
+    "  Không đọc được GreenFeed 2026-12-14",
+    "  Không đọc được GreenFeed 2026-12-17",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-27T02:39:36.192Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -1990,19 +2005,6 @@
   },
   {
    "at": "2026-12-16T10:13:38.526Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-16T09:12:13.899Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
    "newTables": [],
    "gfNew": 0,
