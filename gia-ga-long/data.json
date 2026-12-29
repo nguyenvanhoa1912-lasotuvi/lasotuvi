@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-28T02:55:10.022Z",
-  "lastScan": "2026-12-28T02:55:10.022Z",
+  "updated": "2026-12-29T04:41:58.660Z",
+  "lastScan": "2026-12-29T04:41:58.660Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1481,8 +1481,20 @@
   {
    "title": "Giá trứng gà giảm mạnh tại TP. Hồ Chí Minh - VTVgo",
    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LLTFQRDRPTVA5eEF3T0lQU05yNDNNaG1LMzZmMzVTSlFtZzFZc3Jsbk9BcGZmVXEtbzlEdU1pSk8?oc=5",
-   "date": "2026-12-26",
+   "date": "2026-12-28",
    "source": "VTVgo"
+  },
+  {
+   "title": "Nhiều doanh nghiệp thức ăn chăn nuôi tăng giá bán lần thứ 9 trong năm 2026 - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd051eDNrZnhHcG9hcmhqMkZfWDBvRFFHejhPWHBsRkU2Wlh3ZVR3Z1NuQ3AwUm5jZjFISlVlRUZHLXF0enpGaExCdWZtbEVmSURRRVppVzBwbFBsWUIzWGlSZENSR1pRZENTR1JMbFVYcjdUOUNYRklJejVJM2EyaEdBM1k4UW56bHpnd2NScmY0bDBNSzllQ0FETVl0eGs?oc=5",
+   "date": "2026-12-28",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "Toàn Thắng Corp giới thiệu vắc xin PCV2 thế hệ mới và giải pháp an toàn sinh học, vi sinh trong chăn nuôi - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXFIZGFYMlFwUmlFYlcwYU83ZnprZ3pDaWlpZWJ0WThETU5XczFpcWFzRkdKWVBYMk1xMmc3bDZFX19EMnV6cE9yNXpTSzdVSEluMnJfTE1NWE5UMHpTNGdUeFBzTUxRZVBMZU5RSXpoLUNtVmQwaVAwZ191RU5sRkU3S2JGdVlTQVd5MG10aHFRMTNJZk1qRkJ3eVJha0Z2LXZ2dE9JYjlCaDNpd3VfYlNoU0FlbW51QkNPdQ?oc=5",
+   "date": "2026-12-27",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
    "title": "Doanh nghiệp chăn nuôi heo Top 3 Việt Nam đầu tư nhà máy TACN 1,44 triệu tấn/năm - Tạp chí Chăn nuôi Việt Nam",
@@ -1497,14 +1509,20 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "SASSO bổ nhiệm đối tác kinh doanh mới tại Việt Nam từ năm 2027 - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmgzeVo1UUpES1N0QVp3XzAxVmtJQnVadklIdlN4LUJib3ZJUVBEOUtRR181QkpiUHdvZFZkQ3FScE1kNzNqamFDRFdDNEVZTTJDaU5nd3k2Z2xheWdZSXE1ZU40WDRIQzhqc2xIb2hlX3hidHl4dllhWjZWcVdqMVlzWXEtcDN5NzdSVV93UQ?oc=5",
+   "title": "Giá gà thịt phục hồi, người chăn nuôi Đồng Tháp phấn khởi - Trung tâm Nội dung số và Truyền thông",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0JSRFByandudENfcFhGNmZ0RXNiZmhqdkJDbXJ1elFKNkh5b2dIQ1hGZ0RaZGN1dDJYZ05NUVRNVHMxYTlFRDlObmNxTVN0LS1qY1c3Wk9OQWkxVXEzTEVldks0MF9IWUNfVW04aVBfT18zZDhVb2pjTUZ0VE9vakh5ODdPbkpJa1lfVk51VnFrbXY1WDk4SnYtdnE4ZG9tdF9talphRQ?oc=5",
    "date": "2026-12-23",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
+   "source": "Trung tâm Nội dung số và Truyền thông"
   },
   {
-   "title": "Lai Châu khởi công trang trại chăn nuôi lợn công nghệ cao vốn 92 tỷ đồng - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT3VEVHNBUW9YZVBtS0s3V2dOSVo5dEltV2t3SWVIYUVZa2NYV2d0c1ZPbDUxek1IU0RzRTBzVHJmOEF2VnlRdmZ0SlhrWGoxeldYQ1Jxb0VoUEwzR25lVDE4UkFRV1hUbFNWMzVnNjJxZjBlVURRS2NnMDJsaWJMUUw1N2d6MnprZm9UbDBESjQyNDhXM2FleFRKSHc?oc=5",
+   "title": "Giá gà thịt phục hồi, người chăn nuôi Đồng Tháp phấn khởi - Bnews.vn",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQczJNUUphWi14a3ZCeEdjQ0NtdHNxYzdYVExJbHRtTGFvS3c2QUM5dUdIeDQ0Qi0wZUpoeVpQekFpclFLX091bW01OU04YnoxSjFzOVRzei1xbGJkM2dMdDBzaXJfUi1qRF9tR0wxRGdPdnYzeEx6dlpHLWhQMHdzZzZOTmJGUkVKYTYzVTBB?oc=5",
+   "date": "2026-12-23",
+   "source": "Bnews.vn"
+  },
+  {
+   "title": "SASSO bổ nhiệm đối tác kinh doanh mới tại Việt Nam từ năm 2027 - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmgzeVo1UUpES1N0QVp3XzAxVmtJQnVadklIdlN4LUJib3ZJUVBEOUtRR181QkpiUHdvZFZkQ3FScE1kNzNqamFDRFdDNEVZTTJDaU5nd3k2Z2xheWdZSXE1ZU40WDRIQzhqc2xIb2hlX3hidHl4dllhWjZWcVdqMVlzWXEtcDN5NzdSVV93UQ?oc=5",
    "date": "2026-12-23",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1512,24 +1530,6 @@
    "title": "Phát triển bền vững đàn bò thịt Việt Nam: Nâng cao chất lượng từ công tác giống - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXRBX0JTeHZCSlBIdUtqYTRhQU16Z3VMMGxUSERLTWJoUUoxZ0xna0hFVEh2Q2pyQWRCT29oOHhoVnViM1BTSEVJTzFuQ1BSdm9wZkVPQ2JpVkEzelh6SHpyVGNXZWlzYmtqVVdhRDRwZnduT3g1NFZGUlJ1dVJVQ05CRkJCb3RRUFI1cWtlQ0xIbzlxYTlzS2RkRGlrTTdLOHQzZg?oc=5",
    "date": "2026-12-23",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "Từ 01/01/2027 Bắc Ninh áp dụng quy định khu vực không được phép chăn nuôi - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcks2VTlMLWpTejdCcFBNelg0SXdpZC1QcmlnRzFQWGo4LThidnZTWlZqemtwVkRVd1ZwSFQ0TTZiYjFrWDJLenNUV3lNcEc5bF9YQmNHZXVBRnpmUTJ2LURvaGQxZGU4NEpEWDkxcWszLW8tNG5HLU4wb1lHOUFjV0dBZXo2WThSS3ZLbHJVcEI3ZF8xOGZMOVpzbUU2UQ?oc=5",
-   "date": "2026-12-21",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "Cuộc đua đón Tết của ngành chăn nuôi: Gà Mía số 1 Dabaco - sản phẩm trọng tâm mùa Tết - Người Quan Sát",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd20xREs5bHNLc1JXVm9aVnRNenlBSHJ6MVdFVTJNME90YlpOYnc3TmJIbEtaWnAxUUVhOG5NTlJLRFBmUTdYalZYcDV2X0RMWTVpeHBKZDhITXZKQldlc1hwZXJud3UwYW5UaGpNSFp5SmpDeTVBMUpsdGc0eVdMbXlNbjJaa1BaY0ZnOFhYd0RSYVp1aUNnamhhYlJWZ1Q4ODR4YjFPSkh5WFVpR3Q1aGpPbjNJdGE0QVE?oc=5",
-   "date": "2026-12-21",
-   "source": "Người Quan Sát"
-  },
-  {
-   "title": "Eurofins Sắc Ký Hải Đăng: Khánh thành phòng thí nghiệm mới, tăng năng lực kiểm soát chất lượng nông sản Việt - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPejQtMllyanhZQWlwSWJsdzBERmVMNEFWanNiUTRRMUpBOHhOZi1MRW10MkhiYnd5TTlpckUtS1MxNWgzaG9nOUpDT3JXQzhpRDkzaGtwU09NdkwyX1NXenY1aGRFX3NQck5OZ01pRlFDZEpxbFZoXzZVMU5wQTVHdTFoN3hKR2w3bkh3eHdvMkdyQXdUYU9IUHFhWDlfdDN3U3RjRjZUMEQwcUtGZW5JUHZJcnNYeFFrdVNQN29LV2h2SzU4clJqT3Nn?oc=5",
-   "date": "2026-12-21",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   }
  ],
@@ -1587,6 +1587,23 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-29T04:41:58.660Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 4",
+    "  Không đọc được GreenFeed 2026-12-14",
+    "  Không đọc được GreenFeed 2026-12-17",
+    "  Không đọc được GreenFeed 2026-12-21",
+    "  Không đọc được GreenFeed 2026-12-24",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-28T02:55:10.022Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -1992,19 +2009,6 @@
   },
   {
    "at": "2026-12-16T14:15:24.930Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-16T10:13:38.526Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 9 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
    "newTables": [],
    "gfNew": 0,
