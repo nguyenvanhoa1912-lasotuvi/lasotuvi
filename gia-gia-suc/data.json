@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-29T04:53:16.289Z",
-  "lastScan": "2026-12-29T04:53:16.289Z",
+  "updated": "2026-12-29T07:39:18.350Z",
+  "lastScan": "2026-12-29T07:39:18.350Z",
   "note": "Chuỗi chính: heo thịt hơi tại trại – bảng giá sản phẩm chăn nuôi cả nước (channuoivietnam.com / Tạp chí Chăn nuôi VN), giá ngày. gf: GreenFeed – cột HEO HƠI bình quân vùng (Nam = Đông Nam Bộ, thêm Tây Nam Bộ) và cột HEO GREENFEED. Số đ/kg.",
   "origin": {
    "2026-10-13": "cnvn",
@@ -1506,40 +1506,28 @@
    "source": "Tạp chí Doanh nghiệp và Hội nhập"
   },
   {
-   "title": "Giá heo hơi tăng nhẹ tại 5 địa phương - Tạp chí Nông Thôn Việt",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9COGY1UkJiNTJYTGdKUVJhX2JSNHdFSjliVV96VERVenZWbkhPaVhRS01UYlZBM1JMLU9FamNTbS1jellTU1pwYjYtXy1Ec2p5d0pzZTJkTExpUFRaTEdnZW1jVFhnVFNIdGdmeWZ3NUNrS1JybFEwR0hBVnA?oc=5",
-   "date": "2026-12-29",
-   "source": "Tạp chí Nông Thôn Việt"
-  },
-  {
-   "title": "Giá heo hơi hôm nay 29/12: Đi ngang trên cả nước - Việt Báo",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQU9HcnlqbGMweDFaRU1aemlmc2xwTjdESFAzN182cW9RZEZzLTFkMDhmanUyM091b0I3bERyaXI0OTdJdzZNU3BWR3VLLXNqMm5CYXNfTHllQjllZGcyc2FMeHVBNDJzMFg2VnVQdTVJbFBBaWlfaTN4ZEFYLWNHUWExYw?oc=5",
-   "date": "2026-12-29",
-   "source": "Việt Báo"
-  },
-  {
    "title": "Giá heo hơi ngày 29/12: Tiếp tục giảm, nhiều địa phương chỉ còn 48.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTG9xS3RUcWNLMTI1NEJsR3V3a0tpeDI3REFlbVRPbjBPSF9jeGpPNFNOSjJsRE9ndERGcGtDd002SXE4cjUwVEpZZkZZN1cxQ3kyeTl1OW5aM3Rzb2psN3piWnd3Sk5Zd3hqQU92WTFCVjBaYnpCaGtQNmt0ckZtQ1l5djNYSW54VGU5YzF0a280ZjlXU2htcXdFUGVSTS11aHc?oc=5",
    "date": "2026-12-29",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Giá heo hơi hôm nay 29/12: Cả 34 tỉnh thành giữ giá - Thể Thao 247",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGFTOVVvNTZweWNTUTVJejMwamJuQnY3NnFZOU51a1d6M29McHdvZThfU0UyMnM3ZFFEaFhaMFdXdnc1M2xhaDVKamtYVWJnbk41QWp4VGxjU1JaelVmVFBhUTY1Rl8wdWxGdE4yUHlQSV9OWTBXMm5VOUhzZkZCWG5ZMmJPeXhJam5VZFdjZ2k5QjdSSFgwXzZn?oc=5",
+   "title": "Giá heo hơi tăng nhẹ tại 5 địa phương - Tạp chí Nông Thôn Việt",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9COGY1UkJiNTJYTGdKUVJhX2JSNHdFSjliVV96VERVenZWbkhPaVhRS01UYlZBM1JMLU9FamNTbS1jellTU1pwYjYtXy1Ec2p5d0pzZTJkTExpUFRaTEdnZW1jVFhnVFNIdGdmeWZ3NUNrS1JybFEwR0hBVnA?oc=5",
    "date": "2026-12-29",
-   "source": "Thể Thao 247"
-  },
-  {
-   "title": "Giá heo hơi hôm nay 29/12: Thị trường xuất hiện điểm tăng giá đầu tiên - Báo Thế giới và Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa1VjYlpzOVRfcWVSNnJrLWdqZmRQc1FsYjdGSVhkb3dGTl9mYVcyZmI5bnBSb3Y1OG41aTY2LV8wYUtfRUtpc2ZNVjZUSG8tR1BNdnhuUmEyMmM0c2U0VjN3TGk4SFJiR2lfbXdfdF9jbDVsRjlGdVBVUmx2Z2duSl9kU3hrRmF2SHRKQ1p4R0Q5bG50VkxfMHU1SFJjRVZNanJqOQ?oc=5",
-   "date": "2026-12-29",
-   "source": "Báo Thế giới và Việt Nam"
+   "source": "Tạp chí Nông Thôn Việt"
   },
   {
    "title": "Giá heo hơi hôm nay 29/12: Cả nước 48.000–52.000 đồng/kg - Tạp chí Doanh nghiệp & Kinh tế xanh",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVWxscFlwdkNDQ2p6WEctX3A5UkdOazlPMjNaSGpyMUdWVG9JWExOYzNEUjIyN2JYRDZIYzNlWFJwYWgzaERsSnVlRExOLWxtX3gtOHp0QXBVSFY4ZE9fUzZNX1U5TFhhZ1J5ZXZ4d0RtVFJvWVJacVZ5NHdGOGdnMzVBRXFVZUlJRTIzejBqTmd1bEFVdXotblBnaVRKNUxZbW56REtvbVhYQQ?oc=5",
    "date": "2026-12-29",
    "source": "Tạp chí Doanh nghiệp & Kinh tế xanh"
+  },
+  {
+   "title": "Giá heo hơi hôm nay 29/12: Đi ngang trên cả nước - Việt Báo",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQU9HcnlqbGMweDFaRU1aemlmc2xwTjdESFAzN182cW9RZEZzLTFkMDhmanUyM091b0I3bERyaXI0OTdJdzZNU3BWR3VLLXNqMm5CYXNfTHllQjllZGcyc2FMeHVBNDJzMFg2VnVQdTVJbFBBaWlfaTN4ZEFYLWNHUWExYw?oc=5",
+   "date": "2026-12-29",
+   "source": "Việt Báo"
   },
   {
    "title": "Giá heo hơi hôm nay 28.12.2026: Đà giảm tạm ngưng - Báo Thanh Niên",
@@ -1584,12 +1572,6 @@
    "source": "Tạp chí Thương trường"
   },
   {
-   "title": "Dự báo giá heo hơi ngày 29/12: Có thể xuất hiện điều chỉnh nhẹ - VietnamBiz",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTlprRm9lTDNUeFNwdVhEVFlvUVd1WTlfZUY5OUpQekpFSDAxYVNYU2ZWcHQwdUdZZ3BpblplVTRTU0FFY01fOWU0bnM5OTl0ZWFZX21LNXRJZlY0aDNBOERrdXgzNzJGUUhKN0FlbE5kQ1hEMC13MnBockF2ZUx5UXg4RXRkSW04OWVKNWJOczFReXNXdWdHUzd1MnZ3VkJaMnJxRTFrbw?oc=5",
-   "date": "2026-12-28",
-   "source": "VietnamBiz"
-  },
-  {
    "title": "Giá heo hơi hôm nay 29/12: Một tỉnh đảo chiều tăng nhẹ - VietnamBiz",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNVIzNWZCV3R1Z3FIRURQUGc0RkR3M25YMGd1NTdCWS1FQm45Sjc5WjVONVA1Y0hYcmJsVnE1ODFUYmxndkdfemhBRWNzek1oazU3ZTFuWDljMTZXc09qaE5xLWJZRFpqdXNHN21rRmRDc2VLdmQ1MVBFa3NVc19NTWFqX1JkYzhaQTdvTDB6TUw4c3dKZkRENw?oc=5",
    "date": "2026-12-28",
@@ -1618,6 +1600,24 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGRCSzZ2SFhibXZodnUxYk00OG05eHgtVHFSb01oMHQ0S0hDNHFvLTRoRkNNeUNQdW1ZVjVyTGptbDFrbGVNX2ZBVjhRM2oyWVJoLUtjNjQwVnMzRjY1WF9BTFVyRkhnOEpxbnVFRWJjSVlxMEEwZENiR3RxSWVEVm9xeXB1bExPb0VKdg?oc=5",
    "date": "2026-12-28",
    "source": "Tạp chí Nông Thôn Việt"
+  },
+  {
+   "title": "Giá heo hơi hôm nay 28/12: Cả nước 48.000–52.000 đồng/kg - Tạp chí Doanh nghiệp & Kinh tế xanh",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTlZxQXYzaDdqYU1aR1JNYUtob3pBdHNZakQ0VzRWRDJvMHNmQWZUSUZVdE9LTGdORXhYUWZlN0JDa3h6NnlhMGl4YUFVc2M2Z0FRaktrX2xZU1RWcXZObkc2SVZHX0JSTElQY3p4Q29VVDZpQ1BSYXZ5T3M1R0dadHJrdzR3S3B4Zm5DVkstZUVRZTVpUURNLXdqUTBCVXpFR2pna3FhQVU?oc=5",
+   "date": "2026-12-28",
+   "source": "Tạp chí Doanh nghiệp & Kinh tế xanh"
+  },
+  {
+   "title": "Dự báo giá heo hơi ngày 29/12: Có thể xuất hiện điều chỉnh nhẹ - VietnamBiz",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTlprRm9lTDNUeFNwdVhEVFlvUVd1WTlfZUY5OUpQekpFSDAxYVNYU2ZWcHQwdUdZZ3BpblplVTRTU0FFY01fOWU0bnM5OTl0ZWFZX21LNXRJZlY0aDNBOERrdXgzNzJGUUhKN0FlbE5kQ1hEMC13MnBockF2ZUx5UXg4RXRkSW04OWVKNWJOczFReXNXdWdHUzd1MnZ3VkJaMnJxRTFrbw?oc=5",
+   "date": "2026-12-28",
+   "source": "VietnamBiz"
+  },
+  {
+   "title": "Giá lợn hơi tiếp tục giảm - Báo Thanh Hóa",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hSko1UW0wVUlZN3JGaFh1VkllTU1tWkxBUnVKU2RXQkpWMC1ZenlEdGwxZFR6b0x5a1VkUm1WTmtxazAzMnMwTjlTUHVpN0pRNThQZTY0U2gxZWRvaWxDN0Z4ZVBnbHJjOVF3?oc=5",
+   "date": "2026-12-28",
+   "source": "Báo Thanh Hóa"
   }
  ],
  "mentions": [
@@ -1684,6 +1684,23 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-29T07:39:18.350Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 4",
+    "  Không đọc được GreenFeed 2026-12-14",
+    "  Không đọc được GreenFeed 2026-12-17",
+    "  Không đọc được GreenFeed 2026-12-21",
+    "  Không đọc được GreenFeed 2026-12-24",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-29T04:53:16.289Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
@@ -2127,20 +2144,6 @@
   },
   {
    "at": "2026-12-16T20:00:49.115Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
-    "  GreenFeed 2026-12-10: 34 tỉnh/thành",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-16T14:49:52.977Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 25 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
    "newTables": [],
    "gfNew": 0,
