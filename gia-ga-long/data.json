@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-30T06:32:49.942Z",
-  "lastScan": "2026-12-30T06:32:49.942Z",
+  "updated": "2026-12-30T10:38:38.600Z",
+  "lastScan": "2026-12-30T10:38:38.600Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1491,20 +1491,32 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Giá heo hơi ngày 29/12: Tiếp tục giảm, nhiều địa phương chỉ còn 48.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTG9xS3RUcWNLMTI1NEJsR3V3a0tpeDI3REFlbVRPbjBPSF9jeGpPNFNOSjJsRE9ndERGcGtDd002SXE4cjUwVEpZZkZZN1cxQ3kyeTl1OW5aM3Rzb2psN3piWnd3Sk5Zd3hqQU92WTFCVjBaYnpCaGtQNmt0ckZtQ1l5djNYSW54VGU5YzF0a280ZjlXU2htcXdFUGVSTS11aHc?oc=5",
-   "date": "2026-12-29",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
    "title": "Giá trứng gà giảm mạnh tại TP. Hồ Chí Minh - VTVgo",
    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9LLTFQRDRPTVA5eEF3T0lQU05yNDNNaG1LMzZmMzVTSlFtZzFZc3Jsbk9BcGZmVXEtbzlEdU1pSk8?oc=5",
    "date": "2026-12-28",
    "source": "VTVgo"
   },
   {
+   "title": "Đà Nẵng đặt mục tiêu tiêm phòng vắc xin cho ít nhất 80% tổng đàn vật nuôi năm 2027 - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYUZIX0FOYzhrNzdmdWhHdDQxZ20zSGNuVW5qa25FVlA3VlItOHhOZ24zOU5PMC1qdlNOOEdySGxpVENPTzJZdzAxcXBMU3ZpcDFwWEZKOFZwUmlzVUFyWWpsZmxTZThjRDNDMFA2Y2JuRngxVF9XY2RSYW5aaFNZcGg3VS1vVVZqbHJRME5UZDF6ZWFUQ2lvNWt1S0Vwby10amNoeHVYWnY?oc=5",
+   "date": "2026-12-28",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
    "title": "Nhiều doanh nghiệp thức ăn chăn nuôi tăng giá bán lần thứ 9 trong năm 2026 - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd051eDNrZnhHcG9hcmhqMkZfWDBvRFFHejhPWHBsRkU2Wlh3ZVR3Z1NuQ3AwUm5jZjFISlVlRUZHLXF0enpGaExCdWZtbEVmSURRRVppVzBwbFBsWUIzWGlSZENSR1pRZENTR1JMbFVYcjdUOUNYRklJejVJM2EyaEdBM1k4UW56bHpnd2NScmY0bDBNSzllQ0FETVl0eGs?oc=5",
+   "date": "2026-12-28",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "Cargill được vinh danh tại Vietnam Feed Awards 2026 - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRlhkaW1ucEVWMm55cWtsdjE3a1pBckF4cHpnM3V4dFlzMV9seVU2d2tjd2stdHgyM2JOTTg4eXMxNjU4OXVGV2tSaTlwdUJadi1lVzEyZWZTOTVHNVprNEtsN0x0TDd0S2p2aWhBbkVxaWxYbGpRTGtzV196RENBdg?oc=5",
+   "date": "2026-12-28",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
+   "title": "Mavin Austfeed được vinh danh ở 3 hạng mục tại Vietnam Feed Awards 2026 - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYXFiR2hIV3Q5TVFwdURqZm82NmtjbG5HOXB1b3F2SkJoTllfVzlxWF90NF9xdjc5RzdMN0MxeE0yRGtaN3ozQVdGY3UtMXhEMHlrM0pXdGo2b2ZqOFVqZGxIMGNxWVNYM29qa1JweHUwbjRiSnNDVzdoTEtwUjhkLXJEekg2SDEyOVdMc2xNUlV0QUdLb2ZLUjZyYw?oc=5",
    "date": "2026-12-28",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
@@ -1524,18 +1536,6 @@
    "title": "Giá heo hơi ngày 25/12: Miền Bắc và miền Nam tạm chững, miền Trung tiếp tục giảm - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS3Y3OGVLZjY1UWJwOFRwRXkwX0lXczRtYjE4NnpjV0k3OWZOMzVmSmtOZ0lkVGZiZl95ajQyenozRkZRT29Da1BLdF9YNWR3c2ZuNHU2dTMzUXBka1JXeUR0dFJaLW9DTE5scURvRGg4Z3l1M1pMWnFIcjdiRVI4QjFkX1VsYlVyb3JoaEVKOFZFaUZaQk1CaHdVcWhiNDQyZDdEMw?oc=5",
    "date": "2026-12-25",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "SASSO bổ nhiệm đối tác kinh doanh mới tại Việt Nam từ năm 2027 - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmgzeVo1UUpES1N0QVp3XzAxVmtJQnVadklIdlN4LUJib3ZJUVBEOUtRR181QkpiUHdvZFZkQ3FScE1kNzNqamFDRFdDNEVZTTJDaU5nd3k2Z2xheWdZSXE1ZU40WDRIQzhqc2xIb2hlX3hidHl4dllhWjZWcVdqMVlzWXEtcDN5NzdSVV93UQ?oc=5",
-   "date": "2026-12-23",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "Lai Châu khởi công trang trại chăn nuôi lợn công nghệ cao vốn 92 tỷ đồng - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT3VEVHNBUW9YZVBtS0s3V2dOSVo5dEltV2t3SWVIYUVZa2NYV2d0c1ZPbDUxek1IU0RzRTBzVHJmOEF2VnlRdmZ0SlhrWGoxeldYQ1Jxb0VoUEwzR25lVDE4UkFRV1hUbFNWMzVnNjJxZjBlVURRS2NnMDJsaWJMUUw1N2d6MnprZm9UbDBESjQyNDhXM2FleFRKSHc?oc=5",
-   "date": "2026-12-23",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   }
  ],
@@ -1593,6 +1593,23 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-30T10:38:38.600Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 10 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 2 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 4",
+    "  Không đọc được GreenFeed 2026-12-14",
+    "  Không đọc được GreenFeed 2026-12-17",
+    "  Không đọc được GreenFeed 2026-12-21",
+    "  Không đọc được GreenFeed 2026-12-24",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 10 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-30T06:32:49.942Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 10 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -2039,19 +2056,6 @@
     "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
     "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 14 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
-   ]
-  },
-  {
-   "at": "2026-12-19T02:17:35.627Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 11 · câu trích nguồn bổ sung: 9 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 0",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 11 · câu trích nguồn bổ sung: 9 · lỗi tải: 0"
    ]
   }
  ]
