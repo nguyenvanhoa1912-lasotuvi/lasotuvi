@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": 1,
-  "updated": "2026-12-31T10:43:37.619Z",
-  "lastScan": "2026-12-31T10:43:37.619Z",
+  "updated": "2027-01-01T03:50:50.893Z",
+  "lastScan": "2027-01-01T03:50:50.893Z",
   "note": "Chuỗi chính: bảng giá tại trại Tạp chí Chăn nuôi VN (giá ngày). gf: GreenFeed BQ vùng (Nam = Đông Nam Bộ). Số đ/kg.",
   "origin": {
    "2026-01-06": "cnvn",
@@ -1485,6 +1485,12 @@
    "source": "VTVgo"
   },
   {
+   "title": "Giá heo hơi ngày 31/12: Miền Nam tăng trở lại, Đồng Nai dẫn đầu cả nước - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRWJMYTVaOTROaTVKWlhJX2pxWVAzYmxhak9oMDlJTEN4aU85RnRZYllZWUlyZ2EzWERuZzRHcDVUSW14LVM2OV9fSjNoUVNld0U5QkJRbFpsS2hHWVlUVGh0bmtGcXFpOHBKXzBSaEgxa3VfTmhJNXIyb2NfTUdhZ0hOcGRMR0FkaXpqNDRrRUdQeFNxVElvQw?oc=5",
+   "date": "2026-12-31",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
    "title": "Tết này, người tiêu dùng không lo thiếu trứng - Vietnam.vn",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wSGRSQmFpX00tOTQwc2ZpTDlELTVvaDFiaEJ4MlJRV1dZTWt0UXNnbFgxSWtocWVZMmg5Z0tES2RpNUVHalNxcGEyRUxyZ29sQTY1aHJURGpzbFBhOEpsTFVxNlAzRDBkVl9INDFPeFd5WmU2VVE?oc=5",
    "date": "2026-12-30",
@@ -1497,15 +1503,15 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Gia Thịnh PT khởi công trang trại heo giống công nghệ cao vốn đầu tư 165 tỷ đồng - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbE5NVjdzXzl3ZDFtbUJodmNrSk5tenRVemVwcWxicXJ5cVJpdEFMU2dpZk9hRGZzSjdXREt1b3hDekZKS1BQUWF2TTIybnlQMFpCWGJ0QVFxd1FqOVREcGJyLVZHeE5RRmZ5cXpBdDdqODdNdzlLb1ByVUJ2aFhvanNzekxpMUhKNE1FY0daLVJ5LWMxNVhjdTJGaGM2WWQtXzNmU1J0Zw?oc=5",
+   "title": "Giá heo hơi ngày 29/12: Tiếp tục giảm, nhiều địa phương chỉ còn 48.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTG9xS3RUcWNLMTI1NEJsR3V3a0tpeDI3REFlbVRPbjBPSF9jeGpPNFNOSjJsRE9ndERGcGtDd002SXE4cjUwVEpZZkZZN1cxQ3kyeTl1OW5aM3Rzb2psN3piWnd3Sk5Zd3hqQU92WTFCVjBaYnpCaGtQNmt0ckZtQ1l5djNYSW54VGU5YzF0a280ZjlXU2htcXdFUGVSTS11aHc?oc=5",
    "date": "2026-12-29",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
-   "title": "Thanh Hóa đôn đốc tiến độ 3 dự án chăn nuôi với tổng vốn đầu tư hơn 2.150 tỷ đồng - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYk1qbkdHTk91YUh3dWI0SFpDTklzeUc0em9WdGFtbnZpeDN0aDlDX3ZCR0JwTmJiNlg3U25VcEt3cURqVjM5anZnRUhKWWEtU1JwR0ZGY2NQb1NJYno1VnI1X3dIaTh0UFV3UDFGX2d2aGNZUGdQTlIyQ09GZ1JET2ZqaXplU0pZaGRMcTdESTZuYmFzaTA0bXJpOGpqQjNfUFNPNHI4MkY?oc=5",
-   "date": "2026-12-28",
+   "title": "Gia Thịnh PT khởi công trang trại heo giống công nghệ cao vốn đầu tư 165 tỷ đồng - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbE5NVjdzXzl3ZDFtbUJodmNrSk5tenRVemVwcWxicXJ5cVJpdEFMU2dpZk9hRGZzSjdXREt1b3hDekZKS1BQUWF2TTIybnlQMFpCWGJ0QVFxd1FqOVREcGJyLVZHeE5RRmZ5cXpBdDdqODdNdzlLb1ByVUJ2aFhvanNzekxpMUhKNE1FY0daLVJ5LWMxNVhjdTJGaGM2WWQtXzNmU1J0Zw?oc=5",
+   "date": "2026-12-29",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
@@ -1527,21 +1533,15 @@
    "source": "Tạp chí Chăn nuôi Việt Nam"
   },
   {
+   "title": "Giá heo hơi ngày 28/12: Ba miền đồng loạt đi ngang, mức thấp nhất còn 48.000 đồng/kg - Tạp chí Chăn nuôi Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMDFRU01FRVAybkhBOXJwVU93SURkVU9JRGNUOHRfR1dNZHJQT2FvdUt3c2dldGl5X1Y0VU1YRlA5VU9lVjNHTFRoM2MtT2FDaGVUYmhTMklOTXRXZ2JTaWcyc2xQTDg0dVdEUVE1S211Z2p5NlhDY2VTZ3dESmVYWlRnUWN2MjI2Unozd25GT2RzNzB3WExSa2I2cDYybzRQd2xvaHZtUkJNdw?oc=5",
+   "date": "2026-12-28",
+   "source": "Tạp chí Chăn nuôi Việt Nam"
+  },
+  {
    "title": "Toàn Thắng Corp giới thiệu vắc xin PCV2 thế hệ mới và giải pháp an toàn sinh học, vi sinh trong chăn nuôi - Tạp chí Chăn nuôi Việt Nam",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXFIZGFYMlFwUmlFYlcwYU83ZnprZ3pDaWlpZWJ0WThETU5XczFpcWFzRkdKWVBYMk1xMmc3bDZFX19EMnV6cE9yNXpTSzdVSEluMnJfTE1NWE5UMHpTNGdUeFBzTUxRZVBMZU5RSXpoLUNtVmQwaVAwZ191RU5sRkU3S2JGdVlTQVd5MG10aHFRMTNJZk1qRkJ3eVJha0Z2LXZ2dE9JYjlCaDNpd3VfYlNoU0FlbW51QkNPdQ?oc=5",
    "date": "2026-12-27",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "Từ đàn vịt giống tới niềm tin về cuộc sống tốt đẹp hơn của người nghèo - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1ZzN2tXWGRzWTAyZkY1LXhtOUN4RkNyLVFfVVd0dXFIbDE3YlZwcmJweHcyS1NsQWlScFhzd3ZhSzZQbnBfMEp2cDE5WTh6dlFSRG53ZThLSWJ3MjRnRlNBVHJtdUlCRTYyX3FyWlBjUy1tMzJMX2JNZE5fRkdWNzRsQTBQNUNDZHVlYTNHWnZFZDYtLUExNTBn?oc=5",
-   "date": "2026-12-26",
-   "source": "Tạp chí Chăn nuôi Việt Nam"
-  },
-  {
-   "title": "Doanh nghiệp chăn nuôi heo Top 3 Việt Nam đầu tư nhà máy TACN 1,44 triệu tấn/năm - Tạp chí Chăn nuôi Việt Nam",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUo1aThoamZ0eWlzOUZfelItUWRjMDVCdG5HWnRMMzZaeUxDQXlTLW4wMldWTTc5Q3I3N2ZoVi1vZ3MwUnNUNWVCbnZkdmtLV1NfdnVPZ3lTMXVhQzc4YXdnVklEcXFXTHFjSEU3R2hFN1NfYXNwVkVmd3VPYk81MTZfX2hIV0p0OVhOemFDVC1aMHE0VW1BWS1JU0RwOGZ5RTVxUjZB?oc=5",
-   "date": "2026-12-25",
    "source": "Tạp chí Chăn nuôi Việt Nam"
   }
  ],
@@ -1599,6 +1599,23 @@
   }
  ],
  "log": [
+  {
+   "at": "2027-01-01T03:50:50.893Z",
+   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 11 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
+   "newTables": [],
+   "gfNew": 0,
+   "errors": 0,
+   "detail": [
+    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
+    "Tạp chí Chăn nuôi: thấy 1 bảng giá trong danh mục",
+    "GreenFeed: 60 ngày có bảng giá, cần đọc 4",
+    "  Không đọc được GreenFeed 2026-12-14",
+    "  Không đọc được GreenFeed 2026-12-17",
+    "  Không đọc được GreenFeed 2026-12-21",
+    "  Không đọc được GreenFeed 2026-12-24",
+    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 11 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
+   ]
+  },
   {
    "at": "2026-12-31T10:43:37.619Z",
    "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 11 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
@@ -2063,21 +2080,6 @@
     "  Không đọc được GreenFeed 2026-12-14",
     "  Không đọc được GreenFeed 2026-12-17",
     "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 1"
-   ]
-  },
-  {
-   "at": "2026-12-22T20:25:48.500Z",
-   "summary": "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 0",
-   "newTables": [],
-   "gfNew": 0,
-   "errors": 0,
-   "detail": [
-    "Chăn nuôi Việt Nam: 49 file Excel từ 2026-01-01, cần đọc 0",
-    "Tạp chí Chăn nuôi: thấy 3 bảng giá trong danh mục",
-    "GreenFeed: 60 ngày có bảng giá, cần đọc 2",
-    "  Không đọc được GreenFeed 2026-12-14",
-    "  Không đọc được GreenFeed 2026-12-17",
-    "Bảng giá mới: không · GreenFeed mới: 0 ngày · tin: 13 · câu trích nguồn bổ sung: 7 · lỗi tải: 0"
    ]
   }
  ]
